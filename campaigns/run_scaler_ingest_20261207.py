@@ -44,6 +44,13 @@ Usage (from the benchmark root):
 
     /path/to/python campaigns/run_scaler_ingest_20261207.py \\
         --source /path/to/ScaLERQEC --emlint-source /path/to/emlint-dev
+
+Results layout (``compact_report``): every non-pass verdict keeps its full
+record; a pass keeps name, status, passed and severity; an inconclusive or
+other non-verdict keeps its message; a skip points into the shared
+``skip_reasons`` table. The file stays one JSON object, with one case per line.
+``--compact-existing PATH`` rewrites a full report written by an earlier
+version of this script into that layout and records the original's sha256.
 """
 
 from __future__ import annotations
@@ -371,10 +378,83 @@ def run_stage(
     }
 
 
+_KEEP_ON_PASS = ("kind", "name", "status", "passed", "severity")
+
+
+def compact_report(report: dict[str, Any]) -> dict[str, Any]:
+    """The results layout described in the module docstring."""
+    skip_reasons: list[str] = []
+    index: dict[str, int] = {}
+
+    def record(r: dict[str, Any]) -> dict[str, Any]:
+        if r.get("kind") != "check":
+            return r
+        status = r.get("status")
+        if status == "verdict" and not r.get("passed"):
+            return r
+        out = {k: r.get(k) for k in _KEEP_ON_PASS}
+        if status == "skipped":
+            msg = str(r.get("message"))
+            if msg not in index:
+                index[msg] = len(skip_reasons)
+                skip_reasons.append(msg)
+            out["skip_reason"] = index[msg]
+        elif status != "verdict":
+            out["message"] = r.get("message")
+        return out
+
+    cases = [
+        {
+            **c,
+            "stages": {
+                k: {**s, "records": [record(r) for r in s.get("records") or []]}
+                for k, s in c["stages"].items()
+            },
+        }
+        for c in report["cases"]
+    ]
+    out = {k: v for k, v in report.items() if k != "cases"}
+    out["layout"] = (
+        "compact: non-pass verdicts in full; passes keep name/status/passed/"
+        "severity; non-verdicts keep their message; skips index skip_reasons"
+    )
+    out["skip_reasons"] = skip_reasons
+    out["cases"] = cases
+    return out
+
+
+def write_report(path: Path, report: dict[str, Any]) -> None:
+    """One JSON object; header fields indented, one case per line."""
+    head = {k: v for k, v in report.items() if k != "cases"}
+    text = json.dumps(head, indent=1, default=str)[:-2]
+    lines = [json.dumps(c, separators=(",", ":"), default=str) for c in report["cases"]]
+    text += ',\n "cases": [\n' + ",\n".join(lines) + "\n ]\n}\n"
+    path.write_text(text, encoding="utf-8")
+
+
+def compact_existing(path: Path) -> int:
+    raw = path.read_bytes()
+    report = json.loads(raw)
+    if "layout" in report:
+        print(f"{path} is already compact")
+        return 0
+    compact = compact_report(report)
+    compact["compacted_from"] = {
+        "sha256": sha256_bytes(raw),
+        "bytes": len(raw),
+        "note": "full output of the 2026-12-07 run, before the compact layout",
+    }
+    write_report(path, compact)
+    assert json.loads(path.read_text(encoding="utf-8"))["cases"]
+    print(f"{path}: {len(raw)} -> {path.stat().st_size} bytes")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path)
-    parser.add_argument("--emlint-source", type=Path, required=True)
+    parser.add_argument("--emlint-source", type=Path)
+    parser.add_argument("--compact-existing", type=Path)
     parser.add_argument("--budget", type=float, default=60.0)
     parser.add_argument("--jobs", type=int, default=3)
     parser.add_argument("--worker", type=Path)
@@ -383,6 +463,10 @@ def main() -> int:
     parser.add_argument("--distance", type=int)
     args = parser.parse_args()
 
+    if args.compact_existing is not None:
+        return compact_existing(args.compact_existing)
+    if args.emlint_source is None:
+        parser.error("--emlint-source is required for a run")
     if args.worker is not None:
         worker(args.worker, args.variant, args.stage, args.distance)
         return 0
@@ -584,9 +668,7 @@ def main() -> int:
         "firings": firings,
         "cases": cases,
     }
-    RESULT_JSON.write_text(
-        json.dumps(report, indent=1, default=str) + "\n", encoding="utf-8"
-    )
+    write_report(RESULT_JSON, compact_report(report))
 
     with RUN_LOG.open("a", encoding="utf-8") as log:
         for c in cases:
