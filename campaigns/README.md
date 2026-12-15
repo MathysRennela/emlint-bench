@@ -21,6 +21,13 @@ Scripts whose input DEM trees were produced by internal library-study tooling
 under `external/`; the inputs are not redistributed here, but the outputs of
 the original runs are preserved under `results/raw/`.
 
+The demo corpus labels are re-adjudicated for each emlint release that moves
+which check fires: `reverify_demo_manifest.py --emlint-commit <sha>` stamps
+every baseline and mutant row of `manifests/demo_manifest.jsonl` with a
+`reverified` record (exit code, failing checks, `info` checks) and refuses to
+write if any `expected_check` stops firing. `verify_demo_exit_codes.py` then
+checks the CLI against the latest stamp.
+
 The upstream-issue fixture corpus (`build_upstream_issue_corpus.py`) turns the
 strong-tier findings of the emlint-dev ecosystem survey
 (`notes/ecosystem/UPSTREAM_ISSUE_SURVEY.md`) into labeled fixtures under

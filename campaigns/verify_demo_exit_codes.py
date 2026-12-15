@@ -4,7 +4,9 @@ Sprint task (Day 5): verify exit codes 0/1/2 across the demo corpus. Runs the
 installed `emlint` CLI on every artifact recorded in
 manifests/demo_manifest.jsonl and checks:
 
-- the exit code matches the build-time verified exit code,
+- the exit code matches the latest verified exit code: the `reverified`
+  stamp when the row has one (see reverify_demo_manifest.py), else the
+  build-time `verified_exit_code`,
 - the exit code is one of 0/1/2 (never 3: every demo artifact must be
   lintable by construction),
 - baseline artifacts exit 0 or 2 (warnings allowed), mutants exit 1 or 2.
@@ -55,7 +57,11 @@ def main() -> int:
         for line in MANIFEST.read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    artifacts = [r for r in rows if r.get("artifact_kind") in ("baseline", "baseline_pinned", "mutant")]
+    artifacts = [
+        r
+        for r in rows
+        if r.get("artifact_kind") in ("baseline", "baseline_pinned", "mutant")
+    ]
 
     records: list[dict[str, object]] = []
     failures: list[str] = []
@@ -72,7 +78,13 @@ def main() -> int:
             env=env,
         )
         code = proc.returncode
-        expected = row.get("verified_exit_code")
+        reverified = row.get("reverified") or {}
+        expected = reverified.get("exit_code", row.get("verified_exit_code"))
+        expected_source = (
+            f"reverified on emlint {reverified['emlint']}"
+            if "exit_code" in reverified
+            else "build-time verified"
+        )
         ok_contract = code in (0, 1, 2)
         ok_match = expected is None or code == expected
         record = {
@@ -80,17 +92,20 @@ def main() -> int:
             "kind": row["artifact_kind"],
             "exit_code": code,
             "expected_exit_code": expected,
-            "matches_build_time": code == expected,
+            "expected_source": expected_source,
+            "matches_expected": code == expected,
             "stderr_tail": proc.stderr.strip().splitlines()[-1:] if proc.stderr else [],
         }
         records.append(record)
         if code == 3:
-            failures.append(f"{row['file']}: exit 3 (unlintable) — demo corpus must be lintable")
+            failures.append(
+                f"{row['file']}: exit 3 (unlintable) — demo corpus must be lintable"
+            )
         elif not ok_contract:
             failures.append(f"{row['file']}: exit {code} outside the 0/1/2 contract")
         elif expected is not None and code != expected:
             failures.append(
-                f"{row['file']}: CLI exit {code} != build-time verified exit {expected}"
+                f"{row['file']}: CLI exit {code} != {expected_source} exit {expected}"
             )
 
     summary = {
