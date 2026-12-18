@@ -1,0 +1,3227 @@
+{
+ "campaign": "qliff-ingest-20261218",
+ "purpose": "producer audit and corpus intake; not input to check promotion",
+ "source": {
+  "repo": "https://github.com/plutoniumm/qliff",
+  "commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
+  "package": "qliff==1.0.0",
+  "license": "MIT",
+  "paper": "arXiv:2612.26838v1",
+  "code_executed": true
+ },
+ "environment": {
+  "emlint": "dev tree 0ed82f8bea309b7390c33bc6e82ae82e01399f20",
+  "emlint_pyproject_version": "0.2.8",
+  "emlint_module": "/Users/mathysrennela/GitHub/emlint-dev/.claude/worktrees/affectionate-pascal-1d4bd7/emlint/__init__.py",
+  "qliff": "1.0.0",
+  "stim": "1.16.0",
+  "python": "3.12.13",
+  "platform": "macOS-26.6.2-arm64-arm-64bit"
+ },
+ "p": 0.001,
+ "shots_per_gate": 500,
+ "wall_seconds": 0.8674378748983145,
+ "cases": [
+  {
+   "id": "native_surface_d3_r3_x_pauli",
+   "tier": "native",
+   "code": "surface_d3_r3",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d3_r3_x_pauli.dem",
+   "dem_sha256": "64e36b54afcfc404d928678fc3029d2e34967ae6966f35cd6062ac0c2cd111bf",
+   "mechanisms": 221,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.0025769579224288464,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=3"
+  },
+  {
+   "id": "native_surface_d3_r3_x_readout_asym",
+   "tier": "native",
+   "code": "surface_d3_r3",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d3_r3_x_readout_asym.dem",
+   "dem_sha256": "f4dfb69be07f10e8ee81a873b8502bdef7796f846357ed0419a847f7187406bf",
+   "mechanisms": 221,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.0014866669662296772,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=3"
+  },
+  {
+   "id": "native_surface_d3_r3_x_damping",
+   "tier": "native",
+   "code": "surface_d3_r3",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d3_r3_x_damping.dem",
+   "dem_sha256": "0bc0086d76f57e1190d8c96f035e4ad2a811d4d04166664200e06de804e5ca68",
+   "mechanisms": 221,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.0014041252434253693,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=3"
+  },
+  {
+   "id": "native_surface_d3_r3_z_pauli",
+   "tier": "native",
+   "code": "surface_d3_r3",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d3_r3_z_pauli.dem",
+   "dem_sha256": "22e6581fa2f5fabc0e9ba7db0df7c4dafcf5e1e8a5cd33c1aa84114b875b0731",
+   "mechanisms": 219,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.0013698330149054527,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=3"
+  },
+  {
+   "id": "native_surface_d3_r3_z_readout_asym",
+   "tier": "native",
+   "code": "surface_d3_r3",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d3_r3_z_readout_asym.dem",
+   "dem_sha256": "0e90d47e0a08c07d5f17df1a5c09f54a09a5384409006f6d81e7bbe50525bb84",
+   "mechanisms": 219,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.0013515828177332878,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=3"
+  },
+  {
+   "id": "native_surface_d3_r3_z_damping",
+   "tier": "native",
+   "code": "surface_d3_r3",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d3_r3_z_damping.dem",
+   "dem_sha256": "36a2eb34e81e4cefb9d1e41f678f386f5422239f19e6b17c559f7ce8f4be7731",
+   "mechanisms": 219,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.0013695000670850277,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=3"
+  },
+  {
+   "id": "native_surface_d5_r5_x_pauli",
+   "tier": "native",
+   "code": "surface_d5_r5",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d5_r5_x_pauli.dem",
+   "dem_sha256": "6fb1b338f70f8d4b2ebc0854870d109ab6b11053548664b88d01bd36e983dc93",
+   "mechanisms": 1679,
+   "detectors": 120,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.010186875239014626,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=5"
+  },
+  {
+   "id": "native_surface_d5_r5_x_readout_asym",
+   "tier": "native",
+   "code": "surface_d5_r5",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d5_r5_x_readout_asym.dem",
+   "dem_sha256": "b3a246d3762839af215028d05050d080907bd69352d3846423e2bf0dace1c1d5",
+   "mechanisms": 1679,
+   "detectors": 120,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.010495834052562714,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=5"
+  },
+  {
+   "id": "native_surface_d5_r5_x_damping",
+   "tier": "native",
+   "code": "surface_d5_r5",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d5_r5_x_damping.dem",
+   "dem_sha256": "6ca6668d700b774c1cd47089d1cebeebcc7def41f36177142fdec7a6cc58ac51",
+   "mechanisms": 1679,
+   "detectors": 120,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.013237415812909603,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=5"
+  },
+  {
+   "id": "native_surface_d5_r5_z_pauli",
+   "tier": "native",
+   "code": "surface_d5_r5",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d5_r5_z_pauli.dem",
+   "dem_sha256": "c58bb6db5956cd52d68e2f036f023f9f7945c90353e8cb0f1f2455648078dd78",
+   "mechanisms": 1677,
+   "detectors": 120,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.010240708943456411,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=5"
+  },
+  {
+   "id": "native_surface_d5_r5_z_readout_asym",
+   "tier": "native",
+   "code": "surface_d5_r5",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d5_r5_z_readout_asym.dem",
+   "dem_sha256": "daaed5a8e56104c71dc7ec90d1ee539a647267f62719fbfc180448fd6139f734",
+   "mechanisms": 1677,
+   "detectors": 120,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.010259292088449001,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=5"
+  },
+  {
+   "id": "native_surface_d5_r5_z_damping",
+   "tier": "native",
+   "code": "surface_d5_r5",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_surface_d5_r5_z_damping.dem",
+   "dem_sha256": "c950b2582ece301c6c602d5cc8a7a47ee3ad0e40656b73a72cc6d54e9ea07bf5",
+   "mechanisms": 1677,
+   "detectors": 120,
+   "observables": 1,
+   "max_degree": 4,
+   "emlint_seconds": 0.01019945926964283,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "rotated surface code d=5"
+  },
+  {
+   "id": "native_repetition_d5_r5_x_pauli",
+   "tier": "native",
+   "code": "repetition_d5_r5",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_repetition_d5_r5_x_pauli.dem",
+   "dem_sha256": "f5f8aa3bd801733fb31c9712eb6f0af7591fa0c914d571798a7937adbf8ed512",
+   "mechanisms": 91,
+   "detectors": 16,
+   "observables": 1,
+   "max_degree": 2,
+   "emlint_seconds": 0.0005439165979623795,
+   "emlint_not_passed": [
+    "correctability:inconclusive",
+    "detectability:verdict",
+    "detector_redundancy:inconclusive",
+    "duplicates:inconclusive",
+    "high_probability_mechanisms:inconclusive",
+    "mechanism_time_span:inconclusive",
+    "null_mechanism:inconclusive",
+    "observable_independence:inconclusive",
+    "sensitivity:inconclusive"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": false,
+     "status": "verdict",
+     "severity": "error",
+     "message": "Found 1 undetectable error mechanism instance(s) across 1 distinct location(s) that flip observable(s)."
+    },
+    {
+     "name": "sensitivity",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "correctability",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "observable_independence",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "repetition code d=5"
+  },
+  {
+   "id": "native_repetition_d5_r5_x_readout_asym",
+   "tier": "native",
+   "code": "repetition_d5_r5",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_repetition_d5_r5_x_readout_asym.dem",
+   "dem_sha256": "9a41e3d9a255e2adce671c5a64e153507a9c4c15beb8a43b45f4394454944f6c",
+   "mechanisms": 91,
+   "detectors": 16,
+   "observables": 1,
+   "max_degree": 2,
+   "emlint_seconds": 0.0005930829793214798,
+   "emlint_not_passed": [
+    "correctability:inconclusive",
+    "detectability:verdict",
+    "detector_redundancy:inconclusive",
+    "duplicates:inconclusive",
+    "high_probability_mechanisms:inconclusive",
+    "mechanism_time_span:inconclusive",
+    "null_mechanism:inconclusive",
+    "observable_independence:inconclusive",
+    "sensitivity:inconclusive"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": false,
+     "status": "verdict",
+     "severity": "error",
+     "message": "Found 1 undetectable error mechanism instance(s) across 1 distinct location(s) that flip observable(s)."
+    },
+    {
+     "name": "sensitivity",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "correctability",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "observable_independence",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "repetition code d=5"
+  },
+  {
+   "id": "native_repetition_d5_r5_x_damping",
+   "tier": "native",
+   "code": "repetition_d5_r5",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_repetition_d5_r5_x_damping.dem",
+   "dem_sha256": "e66ddbd79e8d47f7be2b38ad1e08e2619fe0d7c61541683af242479773048a08",
+   "mechanisms": 91,
+   "detectors": 16,
+   "observables": 1,
+   "max_degree": 2,
+   "emlint_seconds": 0.0005685840733349323,
+   "emlint_not_passed": [
+    "correctability:inconclusive",
+    "detectability:verdict",
+    "detector_redundancy:inconclusive",
+    "duplicates:inconclusive",
+    "high_probability_mechanisms:inconclusive",
+    "mechanism_time_span:inconclusive",
+    "null_mechanism:inconclusive",
+    "observable_independence:inconclusive",
+    "sensitivity:inconclusive"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": false,
+     "status": "verdict",
+     "severity": "error",
+     "message": "Found 1 undetectable error mechanism instance(s) across 1 distinct location(s) that flip observable(s)."
+    },
+    {
+     "name": "sensitivity",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "correctability",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "observable_independence",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "inconclusive",
+     "severity": "warning",
+     "message": "inconclusive: substrate check(s) failed at error severity (detectability); downstream verdict suppressed on known-broken input."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "repetition code d=5"
+  },
+  {
+   "id": "native_repetition_d5_r5_z_pauli",
+   "tier": "native",
+   "code": "repetition_d5_r5",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_repetition_d5_r5_z_pauli.dem",
+   "dem_sha256": "55cf4b5c0dcafdfa73757e55a7d3883369a5875ca64f1a41f03ab8d1dca9dbe0",
+   "mechanisms": 65,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 2,
+   "emlint_seconds": 0.0005029579624533653,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "repetition code d=5"
+  },
+  {
+   "id": "native_repetition_d5_r5_z_readout_asym",
+   "tier": "native",
+   "code": "repetition_d5_r5",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_repetition_d5_r5_z_readout_asym.dem",
+   "dem_sha256": "b66aa4617fa66129e13ac1d42d60e23fe725170ea0e41a36c98fdb8747fefedc",
+   "mechanisms": 65,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 2,
+   "emlint_seconds": 0.0005207089707255363,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "repetition code d=5"
+  },
+  {
+   "id": "native_repetition_d5_r5_z_damping",
+   "tier": "native",
+   "code": "repetition_d5_r5",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_repetition_d5_r5_z_damping.dem",
+   "dem_sha256": "a43b98c58332ac390391bbf07ec0046dc49d78c476b4d18ce5b12d3896ec3add",
+   "mechanisms": 65,
+   "detectors": 24,
+   "observables": 1,
+   "max_degree": 2,
+   "emlint_seconds": 0.0004679998382925987,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "repetition code d=5"
+  },
+  {
+   "id": "native_bb_default_r3_x_pauli",
+   "tier": "native",
+   "code": "bb_default_r3",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_bb_default_r3_x_pauli.dem",
+   "dem_sha256": "1385e85dc7d1931d6a93ae6d995ed5988bb2f4cf3168d8746a003cdd98e569df",
+   "mechanisms": 6900,
+   "detectors": 216,
+   "observables": 12,
+   "max_degree": 12,
+   "emlint_seconds": 0.07488191733136773,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 12 of 12)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "qliff's default bivariate-bicycle code"
+  },
+  {
+   "id": "native_bb_default_r3_x_readout_asym",
+   "tier": "native",
+   "code": "bb_default_r3",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_bb_default_r3_x_readout_asym.dem",
+   "dem_sha256": "0e5d21eb98da218a9f4807e103b1d6e7eba5cb62174d854bde9bd45f753b1658",
+   "mechanisms": 6900,
+   "detectors": 216,
+   "observables": 12,
+   "max_degree": 12,
+   "emlint_seconds": 0.06793137500062585,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 12 of 12)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "qliff's default bivariate-bicycle code"
+  },
+  {
+   "id": "native_bb_default_r3_x_damping",
+   "tier": "native",
+   "code": "bb_default_r3",
+   "basis": "X",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_bb_default_r3_x_damping.dem",
+   "dem_sha256": "53a345e6f0beb1409402158faf8308d97705871d02a57382d9d8d2d8c8cd1aa3",
+   "mechanisms": 6900,
+   "detectors": 216,
+   "observables": 12,
+   "max_degree": 12,
+   "emlint_seconds": 0.07647962495684624,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 12 of 12)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "qliff's default bivariate-bicycle code"
+  },
+  {
+   "id": "native_bb_default_r3_z_pauli",
+   "tier": "native",
+   "code": "bb_default_r3",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(1e-3)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_bb_default_r3_z_pauli.dem",
+   "dem_sha256": "719c40e61fb31d22178c90c6acd781761458facf5e12e623269ccc3da4ee421a",
+   "mechanisms": 6900,
+   "detectors": 216,
+   "observables": 12,
+   "max_degree": 12,
+   "emlint_seconds": 0.07248862506821752,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 12 of 12)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "qliff's default bivariate-bicycle code"
+  },
+  {
+   "id": "native_bb_default_r3_z_readout_asym",
+   "tier": "native",
+   "code": "bb_default_r3",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_bb_default_r3_z_readout_asym.dem",
+   "dem_sha256": "42507f74a8defa37bbb9f131a0bf6cd3281f23fafdb34f18029fd4a321b7fdbf",
+   "mechanisms": 6900,
+   "detectors": 216,
+   "observables": 12,
+   "max_degree": 12,
+   "emlint_seconds": 0.0675130421295762,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 12 of 12)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "qliff's default bivariate-bicycle code"
+  },
+  {
+   "id": "native_bb_default_r3_z_damping",
+   "tier": "native",
+   "code": "bb_default_r3",
+   "basis": "Z",
+   "noise": "Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
+   "gates": {
+    "noiseless_detection_events": 0,
+    "noiseless_observable_flips": 0,
+    "gauge_detectors": [],
+    "qliff_warnings": []
+   },
+   "kept": true,
+   "file": "workloads/qliff/native_bb_default_r3_z_damping.dem",
+   "dem_sha256": "fe90694fe1826059141b382840586ca8e4f37a4be64b3780142b60057a193ce8",
+   "mechanisms": 6900,
+   "detectors": 216,
+   "observables": 12,
+   "max_degree": 12,
+   "emlint_seconds": 0.07332754181697965,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 12 of 12)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "description": "qliff's default bivariate-bicycle code"
+  },
+  {
+   "id": "differential_rotated_memory_x_d3_r3",
+   "tier": "differential",
+   "stim_task": "surface_code:rotated_memory_x",
+   "distance": 3,
+   "rounds": 3,
+   "p": 0.001,
+   "file": "workloads/qliff/differential_rotated_memory_x_d3_r3.qliff.dem",
+   "dem_sha256": "bee6d33d41e8c591d6943ac71e50e9ed199f915f5f878e4677d501aa1a84b04a",
+   "circuit_sha256": "9dd6e84ab040958f016fde97edc83f9f069e48c5e9b31960a6f662bcbed1e310",
+   "mechanisms": 221,
+   "qliff_warnings": [],
+   "relate": {
+    "support_faithful": {
+     "all_passed": true,
+     "not_passed": [
+      "relation_probability_policy:skipped"
+     ]
+    },
+    "derived_relative_0.5p": {
+     "all_passed": true,
+     "not_passed": []
+    },
+    "derived_relative_0.4p": {
+     "all_passed": false,
+     "not_passed": [
+      "relation_probability_policy:verdict"
+     ]
+    }
+   },
+   "relate_as_expected": true,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "kept": true
+  },
+  {
+   "id": "differential_rotated_memory_z_d3_r3",
+   "tier": "differential",
+   "stim_task": "surface_code:rotated_memory_z",
+   "distance": 3,
+   "rounds": 3,
+   "p": 0.001,
+   "file": "workloads/qliff/differential_rotated_memory_z_d3_r3.qliff.dem",
+   "dem_sha256": "58df2a27dd9382cf279807b82da2110480427b9a9ca853e383d6684cffa8d202",
+   "circuit_sha256": "434e204bfbaaf708a0e174a7ab0963c21139601c3ec89f83475f05fc51e67e96",
+   "mechanisms": 219,
+   "qliff_warnings": [],
+   "relate": {
+    "support_faithful": {
+     "all_passed": true,
+     "not_passed": [
+      "relation_probability_policy:skipped"
+     ]
+    },
+    "derived_relative_0.5p": {
+     "all_passed": true,
+     "not_passed": []
+    },
+    "derived_relative_0.4p": {
+     "all_passed": false,
+     "not_passed": [
+      "relation_probability_policy:verdict"
+     ]
+    }
+   },
+   "relate_as_expected": true,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "kept": true
+  },
+  {
+   "id": "differential_rotated_memory_x_d5_r5",
+   "tier": "differential",
+   "stim_task": "surface_code:rotated_memory_x",
+   "distance": 5,
+   "rounds": 5,
+   "p": 0.001,
+   "file": "workloads/qliff/differential_rotated_memory_x_d5_r5.qliff.dem",
+   "dem_sha256": "50f330a63ca04d2c8086a01a07e4ce5cc217ba90b97b828305de921db8576745",
+   "circuit_sha256": "d50a533f90eae47ab70b1ee86689d7f2739305563b864cf66243c79b03f6471c",
+   "mechanisms": 1679,
+   "qliff_warnings": [],
+   "relate": {
+    "support_faithful": {
+     "all_passed": true,
+     "not_passed": [
+      "relation_probability_policy:skipped"
+     ]
+    },
+    "derived_relative_0.5p": {
+     "all_passed": true,
+     "not_passed": []
+    },
+    "derived_relative_0.4p": {
+     "all_passed": false,
+     "not_passed": [
+      "relation_probability_policy:verdict"
+     ]
+    }
+   },
+   "relate_as_expected": true,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "kept": true
+  },
+  {
+   "id": "differential_rotated_memory_z_d5_r5",
+   "tier": "differential",
+   "stim_task": "surface_code:rotated_memory_z",
+   "distance": 5,
+   "rounds": 5,
+   "p": 0.001,
+   "file": "workloads/qliff/differential_rotated_memory_z_d5_r5.qliff.dem",
+   "dem_sha256": "524964de67894014c8102e790d4bd4446751b0fb836abff05ccc1b2c4c778674",
+   "circuit_sha256": "340de2731f9148b8da891541644047f316658f0df4ba6067cf99b4f9b90fa380",
+   "mechanisms": 1677,
+   "qliff_warnings": [],
+   "relate": {
+    "support_faithful": {
+     "all_passed": true,
+     "not_passed": [
+      "relation_probability_policy:skipped"
+     ]
+    },
+    "derived_relative_0.5p": {
+     "all_passed": true,
+     "not_passed": []
+    },
+    "derived_relative_0.4p": {
+     "all_passed": false,
+     "not_passed": [
+      "relation_probability_policy:verdict"
+     ]
+    }
+   },
+   "relate_as_expected": true,
+   "emlint_not_passed": [
+    "detector_redundancy:skipped",
+    "mechanism_time_span:skipped"
+   ],
+   "emlint_results": [
+    {
+     "name": "detectability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanisms that flip observables also trigger detectors."
+    },
+    {
+     "name": "sensitivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "All detectors are triggered by at least one error mechanism."
+    },
+    {
+     "name": "observable_coverage",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All declared observables are flipped by at least one error mechanism. An observable whose every mechanism was dropped is invisible in DEM text when it has the highest index; declare --context expected_observables=N to check it."
+    },
+    {
+     "name": "probability_bounds",
+     "passed": true,
+     "status": "verdict",
+     "severity": "error",
+     "message": "All error mechanism probabilities are finite and in the open interval (0, 1)."
+    },
+    {
+     "name": "duplicates",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No duplicate mechanism signatures found."
+    },
+    {
+     "name": "correctability",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every syndrome maps to at most one distinct set of logical observables."
+    },
+    {
+     "name": "null_mechanism",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "No mechanism has empty detector and observable support."
+    },
+    {
+     "name": "high_probability_mechanisms",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Every event's probability, the XOR fold of the lines flipping its targets, is \u2264 0.3, and no event has probability \u2248 0.5 without an observable flip."
+    },
+    {
+     "name": "observable_independence",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Observable rows are linearly independent over GF(2) (rank 1 of 1)."
+    },
+    {
+     "name": "detector_redundancy",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: detector_redundancy needs a declared family expectation (expected_redundancy, e.g. k/2 for bivariate bicycle codes); a bare intolerance of detector dependence is a family assumption, not a check."
+    },
+    {
+     "name": "mechanism_time_span",
+     "passed": false,
+     "status": "skipped",
+     "severity": "warning",
+     "message": "skipped: no round axis declared; the time coordinate of a detector is producer-specific. Declare it with --context round_axis=<index> (Stim's generated circuits use the last coordinate: round_axis=-1)."
+    },
+    {
+     "name": "connectivity",
+     "passed": true,
+     "status": "verdict",
+     "severity": "warning",
+     "message": "Decoding graph is fully connected."
+    }
+   ],
+   "kept": true
+  }
+ ]
+}
