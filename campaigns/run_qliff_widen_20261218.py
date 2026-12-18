@@ -626,9 +626,7 @@ def main() -> int:
             rows += native("noise", code_id, memory, description, noise_id, noise, spec)
     rows += differential()
     wall = time.perf_counter() - start
-    (OUT_DIR / "corpus_meta.json").write_text(
-        json.dumps(corpus_meta(rows), indent=2) + "\n", encoding="utf-8"
-    )
+    write_meta(OUT_DIR / "corpus_meta.json", corpus_meta(rows))
     report = {
         "campaign": CAMPAIGN,
         "purpose": "producer audit and corpus intake; not input to check promotion",
@@ -687,6 +685,15 @@ def main() -> int:
     for i in findings:
         print("  finding:", i)
     return 1 if unadjudicated else 0
+
+
+def write_meta(path: Path, meta: dict[str, Any]) -> None:
+    """corpus_meta.json with one entry per line, to keep the committed file small."""
+    lines = ",\n".join(
+        f"  {json.dumps(k)}: {json.dumps(v, separators=(',', ':'), ensure_ascii=False)}"
+        for k, v in meta.items()
+    )
+    path.write_text("{\n" + lines + "\n}\n", encoding="utf-8")
 
 
 def compact_report(report: dict[str, Any]) -> dict[str, Any]:
