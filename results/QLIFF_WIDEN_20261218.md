@@ -68,7 +68,7 @@ does an adjudicated class that starts to pass.
 |---|---|
 | 109 entries | clean (only context-dependent skips) |
 | `differential_color_code_memory_xyz_d3_r3` | `correctability` (warning). This is the ledger's existing **E-012**, EXPECTED STRUCTURE: Stim's color-code circuit has circuit distance about (d+1)/2, and qliff's translation carries the same structure. |
-| 27 `native`/`noise` entries on qliff's 6.6.6 color code d=3 (every noise model) | `correctability` (warning) on 3 syndromes. The opt-in `distance` check with `expected_distance=3` finds an undetectable-logical witness of weight 2, so circuit distance ≤ 2 < 3, the same hook pattern as E-012 but on qliff's own circuit. **pending_adjudication** |
+| 27 `native`/`noise` entries on qliff's 6.6.6 color code d=3 (every noise model) | `correctability` (warning) on 3 syndromes. The opt-in `distance` check with `expected_distance=3` finds an undetectable-logical witness of weight 2, so circuit distance ≤ 2 < 3, the same hook pattern as E-012 but on qliff's own circuit. **EXPECTED STRUCTURE** (maintainer, 2026-12-18): emlint-dev ledger **E-027**. `corpus_meta.json` records `expected_result: known_findings`, `adjudication: expected_structure` |
 
 All 11 differentials pass `relate` with `relation_intent=support_faithful`
 (equal mechanism supports) and with `derived` at a relative tolerance of 0.5p.

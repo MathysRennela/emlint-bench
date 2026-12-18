@@ -522,6 +522,28 @@ def differential() -> list[dict]:
 # Human adjudications of emlint findings on kept entries, keyed by id prefix.
 # Applied only while the failing verdicts are exactly the adjudicated ones.
 FINDING_ADJUDICATIONS: dict[str, dict[str, Any]] = {
+    "native_hex_color_d3_r3_": {
+        "verdicts": ["correctability:verdict"],
+        "adjudication": "expected_structure",
+        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+        "note": (
+            "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 "
+            "undetectable-logical witness against d=3): the hook pattern of E-012 "
+            "in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the "
+            "maintainer, 2026-12-18."
+        ),
+    },
+    "noise_hex_color_d3_r3_": {
+        "verdicts": ["correctability:verdict"],
+        "adjudication": "expected_structure",
+        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+        "note": (
+            "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 "
+            "undetectable-logical witness against d=3): the hook pattern of E-012 "
+            "in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the "
+            "maintainer, 2026-12-18."
+        ),
+    },
     "differential_color_code_memory_xyz_d3_": {
         "verdicts": ["correctability:verdict"],
         "adjudication": "expected_structure",

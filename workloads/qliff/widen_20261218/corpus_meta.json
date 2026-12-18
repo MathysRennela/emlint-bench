@@ -438,10 +438,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Readout(1e-3)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "0439789373c85e17e0fbb726aea52571ee6c8e8c1bba1fac02d3764a08ed26ff"
+    "adjudication": "expected_structure",
+    "dem_sha256": "0439789373c85e17e0fbb726aea52571ee6c8e8c1bba1fac02d3764a08ed26ff",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_hex_color_d3_r3_z_pauli": {
     "file": "workloads/qliff/widen_20261218/native_hex_color_d3_r3_z_pauli.dem",
@@ -450,10 +452,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Readout(1e-3)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "4467315a0ca44bb132c610b988887ecf055aa55251482820502dcd2f5146a4e9"
+    "adjudication": "expected_structure",
+    "dem_sha256": "4467315a0ca44bb132c610b988887ecf055aa55251482820502dcd2f5146a4e9",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_hex_color_d3_r3_x_readout_asym": {
     "file": "workloads/qliff/widen_20261218/native_hex_color_d3_r3_x_readout_asym.dem",
@@ -462,10 +466,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "a22097bd6cbb952eb6b8fe7387a59d11334d88f77364a8305b0188e9b83bc599"
+    "adjudication": "expected_structure",
+    "dem_sha256": "a22097bd6cbb952eb6b8fe7387a59d11334d88f77364a8305b0188e9b83bc599",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_hex_color_d3_r3_z_readout_asym": {
     "file": "workloads/qliff/widen_20261218/native_hex_color_d3_r3_z_readout_asym.dem",
@@ -474,10 +480,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Readout(p01=0.002, p10=0.01)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "46bfdf6f70a73b4831d65c847866cf5e164c589660825c5e8d2693cb5f908f86"
+    "adjudication": "expected_structure",
+    "dem_sha256": "46bfdf6f70a73b4831d65c847866cf5e164c589660825c5e8d2693cb5f908f86",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_hex_color_d3_r3_x_damping": {
     "file": "workloads/qliff/widen_20261218/native_hex_color_d3_r3_x_damping.dem",
@@ -486,10 +494,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "5c18e4ca2857d6d482a08848685940d7710a473b132ad9480826705fec41de74"
+    "adjudication": "expected_structure",
+    "dem_sha256": "5c18e4ca2857d6d482a08848685940d7710a473b132ad9480826705fec41de74",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_hex_color_d3_r3_z_damping": {
     "file": "workloads/qliff/widen_20261218/native_hex_color_d3_r3_z_damping.dem",
@@ -498,10 +508,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + AD(t1=100e-6, tphi=80e-6)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "558a0afaf7eb688aa8f9299b2c51c52049944523e17e3c6c6c6c32ce3845854e"
+    "adjudication": "expected_structure",
+    "dem_sha256": "558a0afaf7eb688aa8f9299b2c51c52049944523e17e3c6c6c6c32ce3845854e",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_cdsc_d3_r3_x_pauli": {
     "file": "workloads/qliff/widen_20261218/native_cdsc_d3_r3_x_pauli.dem",
@@ -1285,10 +1297,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Crosstalk(1e-3, ZZ)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "a975f5661ea819b65c0c898529c6f8376b39e4bb7b2bb994aea4dc0e67c9a389"
+    "adjudication": "expected_structure",
+    "dem_sha256": "a975f5661ea819b65c0c898529c6f8376b39e4bb7b2bb994aea4dc0e67c9a389",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_crosstalk": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_crosstalk.dem",
@@ -1297,10 +1311,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Crosstalk(1e-3, ZZ)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "5e8bfde11ed116a87a99281a669698eeb45db3d1725bb4f1b232dbb07f1d58f1"
+    "adjudication": "expected_structure",
+    "dem_sha256": "5e8bfde11ed116a87a99281a669698eeb45db3d1725bb4f1b232dbb07f1d58f1",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_x_drift": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_drift.dem",
@@ -1309,10 +1325,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Drift(0.5, linear)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "6bec4efd8992d9a8e449aab1acd7e0418db86309150b8094814c29f5466af49b"
+    "adjudication": "expected_structure",
+    "dem_sha256": "6bec4efd8992d9a8e449aab1acd7e0418db86309150b8094814c29f5466af49b",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_drift": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_drift.dem",
@@ -1321,10 +1339,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Drift(0.5, linear)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "8cd400dd20ae3637088909415503df92e3d6c25d9e82feed4c0711adcc75a0e1"
+    "adjudication": "expected_structure",
+    "dem_sha256": "8cd400dd20ae3637088909415503df92e3d6c25d9e82feed4c0711adcc75a0e1",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_x_gad": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_gad.dem",
@@ -1333,11 +1353,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + GAD(1e-3, p=0.9, exact)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
+    "adjudication": "expected_structure",
     "dem_sha256": "86ab9cb65b04c4562c8f2814ae3624860d011d9cafe864425975bc1f6be6d699",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states."
+    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states. qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
   },
   "noise_hex_color_d3_r3_z_gad": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_gad.dem",
@@ -1346,11 +1367,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + GAD(1e-3, p=0.9, exact)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
+    "adjudication": "expected_structure",
     "dem_sha256": "664fd61b9393a53b54aa6626faa44203f8dd2fc71f1090965c7dff4fc0230e27",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states."
+    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states. qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
   },
   "noise_hex_color_d3_r3_x_reset_fail": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_reset_fail.dem",
@@ -1359,10 +1381,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Reset(0.002, 0.01)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "a3d55424088f48b5f971ccc46ecc5c766c7021dfada612970e11b6d8b332de2e"
+    "adjudication": "expected_structure",
+    "dem_sha256": "a3d55424088f48b5f971ccc46ecc5c766c7021dfada612970e11b6d8b332de2e",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_reset_fail": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_reset_fail.dem",
@@ -1371,10 +1395,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Reset(0.002, 0.01)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "7912c3dfabb9155aa094bb53b619681025d38633806d3d34a6b69cdd14bfbf0a"
+    "adjudication": "expected_structure",
+    "dem_sha256": "7912c3dfabb9155aa094bb53b619681025d38633806d3d34a6b69cdd14bfbf0a",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_x_si1000": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_si1000.dem",
@@ -1383,10 +1409,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise SI1000(1e-3)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "a97d6e648671c5aca83b9e80acb230f92174dde94a054b9bd9db6e3477b811f7"
+    "adjudication": "expected_structure",
+    "dem_sha256": "a97d6e648671c5aca83b9e80acb230f92174dde94a054b9bd9db6e3477b811f7",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_si1000": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_si1000.dem",
@@ -1395,10 +1423,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise SI1000(1e-3)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "0afa838d4b4e1f22ab9e9206be5381b756c0aaf0689bdc885c82255109e1e19b"
+    "adjudication": "expected_structure",
+    "dem_sha256": "0afa838d4b4e1f22ab9e9206be5381b756c0aaf0689bdc885c82255109e1e19b",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_x_off": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_off.dem",
@@ -1407,10 +1437,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Off(1e-3)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "90e134b9e52d52f8ef7ee04e24c0be1939eb58ac939a94ff87fe0d7118a4d4aa"
+    "adjudication": "expected_structure",
+    "dem_sha256": "90e134b9e52d52f8ef7ee04e24c0be1939eb58ac939a94ff87fe0d7118a4d4aa",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_off": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_off.dem",
@@ -1419,10 +1451,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Off(1e-3)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "0f95a9e0a44f03072a7111410d26b08c1049a733eb72d376f8a3702891943188"
+    "adjudication": "expected_structure",
+    "dem_sha256": "0f95a9e0a44f03072a7111410d26b08c1049a733eb72d376f8a3702891943188",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_x_dephase_t2": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_dephase_t2.dem",
@@ -1431,10 +1465,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Dephase(t2=50e-6)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "bb79d41b31e67f293a0435b4cd0d206f66b1b9e1cf1d8d79d1a870a46850da6e"
+    "adjudication": "expected_structure",
+    "dem_sha256": "bb79d41b31e67f293a0435b4cd0d206f66b1b9e1cf1d8d79d1a870a46850da6e",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_dephase_t2": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_dephase_t2.dem",
@@ -1443,10 +1479,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Dephase(t2=50e-6)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "c1094389c0ece50b6a63281c5625b50821a067f6b196eeeeafc1a048272daee8"
+    "adjudication": "expected_structure",
+    "dem_sha256": "c1094389c0ece50b6a63281c5625b50821a067f6b196eeeeafc1a048272daee8",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_x_coupler": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_coupler.dem",
@@ -1455,10 +1493,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Coupler(1e-3, memory=1e-6, xx=0.5, zz=0.5)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "663a738f892111f3223f8e2e46a8dacdca1fab40d8d876c50917c2db8e4b20da"
+    "adjudication": "expected_structure",
+    "dem_sha256": "663a738f892111f3223f8e2e46a8dacdca1fab40d8d876c50917c2db8e4b20da",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_coupler": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_coupler.dem",
@@ -1467,10 +1507,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Coupler(1e-3, memory=1e-6, xx=0.5, zz=0.5)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
-    "dem_sha256": "05c6798f13a7d6a52f23c3785be786932a08294ce15b6cfc233097995499c1d1"
+    "adjudication": "expected_structure",
+    "dem_sha256": "05c6798f13a7d6a52f23c3785be786932a08294ce15b6cfc233097995499c1d1",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_zz": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_zz.dem",
@@ -1479,11 +1521,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + ZZ(zeta=1e5)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
+    "adjudication": "expected_structure",
     "dem_sha256": "b2f4013839af8693a79085922e5e846ac13b1e1ea7633386ef91ad5b1907b3a7",
-    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT)."
+    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT). qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
   },
   "noise_hex_color_d3_r3_x_stark": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_stark.dem",
@@ -1492,11 +1535,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Stark(0.05)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
+    "adjudication": "expected_structure",
     "dem_sha256": "3a28b68192c0693a7a94e142d5bb6df3c3d11bf0b263edc7e9222fdfe3640832",
-    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT)."
+    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT). qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
   },
   "noise_hex_color_d3_r3_x_detune": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_detune.dem",
@@ -1505,11 +1549,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, X memory, noise Depolarize(1e-3) + Detune(sigma=1e5)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
+    "adjudication": "expected_structure",
     "dem_sha256": "0396518fdd93586839f98f163937600b4dfc56d97714d5fd9f443fb50ebbdd0f",
-    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT)."
+    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT). qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
   },
   "noise_hex_color_d3_r3_z_detune": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_detune.dem",
@@ -1518,11 +1563,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Detune(sigma=1e5)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
+    "adjudication": "expected_structure",
     "dem_sha256": "2db7e0ca8ac2cfbf0a8b060eb867292d6cb4898b4501f633d8394e7651d95a21",
-    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT)."
+    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT). qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
   },
   "noise_hex_color_d3_r3_z_turn": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_turn.dem",
@@ -1531,11 +1577,12 @@
     "compiler_commit": "951aaf82f781ef0c834644c231cdee6a0cd5a382",
     "circuit_description": "6.6.6 color code on a torus d=3, Z memory, noise Depolarize(1e-3) + Turn(0.03, X)",
     "known_correct": true,
-    "expected_result": "pending_adjudication",
+    "expected_result": "known_findings",
     "bug_class_exercised": null,
-    "adjudication": null,
+    "adjudication": "expected_structure",
     "dem_sha256": "78cae20e87ac2eb91b1426f76274d67d58109a4624464cbf959f12964ef93e95",
-    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT)."
+    "note": "Coherent noise piece: qliff's DEM is an incoherent approximation of it (interference kept to fourth order). This entry agrees with qliff's sampler within 5 standard errors at 20000 shots; the same family of pieces fails that gate on some other code and basis combinations of this campaign (see EXPECTED_INCONSISTENT). qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
   },
   "differential_repetition_code_memory_d3_r3": {
     "file": "workloads/qliff/widen_20261218/differential_repetition_code_memory_d3_r3.qliff.dem",
