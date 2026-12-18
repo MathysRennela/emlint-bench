@@ -154,7 +154,7 @@
     "bug_class_exercised": null,
     "adjudication": "expected_structure",
     "dem_sha256": "f5f8aa3bd801733fb31c9712eb6f0af7591fa0c914d571798a7937adbf8ed512",
-    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-025",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-026",
     "note": "detectability (DEM001, error) fails on `error(p) L0`: in an X-basis repetition memory, every single Z fault on the data flips the X logical and no detector, since the code has distance 1 against phase flips. This is a true structural property of the experiment, not a qliff defect. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_repetition_d5_r5_x_readout_asym": {
@@ -168,7 +168,7 @@
     "bug_class_exercised": null,
     "adjudication": "expected_structure",
     "dem_sha256": "9a41e3d9a255e2adce671c5a64e153507a9c4c15beb8a43b45f4394454944f6c",
-    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-025",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-026",
     "note": "detectability (DEM001, error) fails on `error(p) L0`: in an X-basis repetition memory, every single Z fault on the data flips the X logical and no detector, since the code has distance 1 against phase flips. This is a true structural property of the experiment, not a qliff defect. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_repetition_d5_r5_x_damping": {
@@ -182,7 +182,7 @@
     "bug_class_exercised": null,
     "adjudication": "expected_structure",
     "dem_sha256": "e66ddbd79e8d47f7be2b38ad1e08e2619fe0d7c61541683af242479773048a08",
-    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-025",
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-026",
     "note": "detectability (DEM001, error) fails on `error(p) L0`: in an X-basis repetition memory, every single Z fault on the data flips the X logical and no detector, since the code has distance 1 against phase flips. This is a true structural property of the experiment, not a qliff defect. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "native_repetition_d5_r5_z_pauli": {

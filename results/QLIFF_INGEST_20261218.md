@@ -14,7 +14,7 @@
 > - **Producer:** `python -I campaigns/run_qliff_ingest_20261218.py` (wall time
 >   about 1 s).
 > - **Environment:** emlint dev tree at
->   `905001568501f3ee3cfdf4860177b8fd68b63bf9` (pyproject version 0.2.8,
+>   `27516206fc71d5f22b9cc2d0ed7df77f14f70ba2` (pyproject version 0.2.8,
 >   editable install), qliff 1.0.0, stim 1.16.0, Python 3.12.13, macOS 26.6
 >   arm64.
 > - **Evidence:**
@@ -93,7 +93,7 @@ qliff adds the branches of a noise channel; Stim splits the channel into
 independent mechanisms. Under `DEPOLARIZE2(p)` this puts qliff's rates up to
 7p/15 ≈ 0.467p below Stim's (derived). The tolerance bracket above confirms
 that bound. The emlint CLI gained `--probability-tolerance` and
-`--probability-tolerance-mode` in commit `0ed82f8b` so that this comparison
+`--probability-tolerance-mode` in emlint-dev #485 so that this comparison
 can also be run from the command line.
 
 The noise model does not change any verdict. Within each code and basis, the
@@ -103,7 +103,7 @@ three DEMs have the same mechanism count and differ only in their rates.
 
 | Entry | Finding | Analysis | Status |
 |---|---|---|---|
-| `native_repetition_d5_r5_x_{pauli,readout_asym,damping}` | DEM001 detectability: an observable flip with no detector | In an X-basis repetition memory, every single Z fault on the data flips the X logical while no detector sees it: the code has distance 1 against phase flips. emlint reports a true structural property of the experiment, not a qliff defect. Stim generates only the Z-basis repetition memory, so the corpus has no earlier case of this class. | **EXPECTED STRUCTURE** (maintainer, 2026-12-18): ledger E-025 in emlint-dev. `corpus_meta.json` records `expected_result: known_findings`, `adjudication: expected_structure` |
+| `native_repetition_d5_r5_x_{pauli,readout_asym,damping}` | DEM001 detectability: an observable flip with no detector | In an X-basis repetition memory, every single Z fault on the data flips the X logical while no detector sees it: the code has distance 1 against phase flips. emlint reports a true structural property of the experiment, not a qliff defect. Stim generates only the Z-basis repetition memory, so the corpus has no earlier case of this class. | **EXPECTED STRUCTURE** (maintainer, 2026-12-18): ledger E-026 in emlint-dev. `corpus_meta.json` records `expected_result: known_findings`, `adjudication: expected_structure` |
 
 ## Known limits
 

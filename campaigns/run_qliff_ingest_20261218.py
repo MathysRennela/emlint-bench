@@ -357,7 +357,7 @@ ADJUDICATIONS = {
     "native_repetition_d5_r5_x_": {
         "verdicts": ["detectability:verdict"],
         "adjudication": "expected_structure",
-        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-025",
+        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-026",
         "note": (
             "detectability (DEM001, error) fails on `error(p) L0`: in an X-basis "
             "repetition memory, every single Z fault on the data flips the X "
