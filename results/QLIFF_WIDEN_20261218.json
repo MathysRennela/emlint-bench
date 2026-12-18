@@ -10,7 +10,7 @@
   "code_executed": true
  },
  "environment": {
-  "emlint": "dev tree 2332adbaff2219038e2e786318eccff70cb28978",
+  "emlint": "dev tree 956ae7df769aa0e89cbede9590f836a728f4c22c",
   "emlint_pyproject_version": "0.2.8",
   "emlint_module": "/Users/mathysrennela/GitHub/emlint-dev/.claude/worktrees/affectionate-pascal-1d4bd7/emlint/__init__.py",
   "qliff": "1.0.0",
@@ -25,7 +25,7 @@
   "seed": 20261218,
   "z_max": 5.0
  },
- "wall_seconds": 4.842658209148794,
+ "wall_seconds": 5.056970582809299,
  "cases": [
   {
    "id": "native_toric_d3_r3_x_pauli",
@@ -43,8 +43,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.3693522599599453,
-     "max_abs_z_observable": 1.1805815666602288,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.2304937913838634,
+     "max_abs_z_observable": 1.152046932941159,
      "aggregate_z": 0.707503172637419,
      "relative_deviation": 0.008903439043184136,
      "passed": true
@@ -165,8 +166,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.6249144843419603,
-     "max_abs_z_observable": 1.339155138290499,
+     "max_abs_z_observable": 1.3223148943278504,
      "aggregate_z": -1.0952331685012047,
      "relative_deviation": -0.013902650708527031,
      "passed": true
@@ -287,6 +289,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.62044857886693,
      "max_abs_z_observable": 0.5096565678258133,
      "aggregate_z": -2.96635626827027,
@@ -409,6 +412,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.9105005385095413,
      "max_abs_z_observable": 1.5923884201913312,
      "aggregate_z": -1.3082340225851798,
@@ -531,8 +535,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.2062907881797598,
-     "max_abs_z_observable": 1.3136342040974003,
+     "max_abs_z_observable": 1.3018368763694443,
      "aggregate_z": -0.15459361635619487,
      "relative_deviation": -0.0009210180977728966,
      "passed": true
@@ -653,6 +658,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.845917162988073,
      "max_abs_z_observable": 2.33641319902584,
      "aggregate_z": 0.06340020490409311,
@@ -775,7 +781,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 1.6548744136033757,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.5997098893841808,
      "max_abs_z_observable": 0.19238497780939517,
      "aggregate_z": 0.6365726825649785,
      "relative_deviation": 0.01167111602498605,
@@ -897,6 +904,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.6582391558370848,
      "max_abs_z_observable": 0.12666397879827407,
      "aggregate_z": 0.09803520605594555,
@@ -1019,7 +1027,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 1.8131949051388427,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.7688553284455135,
      "max_abs_z_observable": 0.3428070444854091,
      "aggregate_z": 0.09896662301122601,
      "relative_deviation": 0.0012008998002872584,
@@ -1141,8 +1150,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.621180481609064,
-     "max_abs_z_observable": 0.45204029390769035,
+     "max_abs_z_observable": 0.44800065100367353,
      "aggregate_z": -0.9656052400401953,
      "relative_deviation": -0.011500394006297765,
      "passed": true
@@ -1263,8 +1273,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.5448187225463959,
-     "max_abs_z_observable": 0.944671170901278,
+     "max_abs_z_observable": 0.9377804808489617,
      "aggregate_z": -0.20674126627295042,
      "relative_deviation": -0.001814604170609302,
      "passed": true
@@ -1385,8 +1396,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.371339696231356,
-     "max_abs_z_observable": 0.7294597780397676,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.324491072341754,
+     "max_abs_z_observable": 0.7237380992822552,
      "aggregate_z": 1.1199398715227684,
      "relative_deviation": 0.010298949137791391,
      "passed": true
@@ -1507,6 +1519,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.050650132331447,
      "max_abs_z_observable": 0.6867458838908422,
      "aggregate_z": -1.083234248768887,
@@ -1629,7 +1642,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.050536596552153,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.9718016649178147,
      "max_abs_z_observable": 1.6292784860940668,
      "aggregate_z": -0.4245388635722154,
      "relative_deviation": -0.004419478942303212,
@@ -1751,7 +1765,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.4100115189944273,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.353237821682428,
      "max_abs_z_observable": 0.502504716158242,
      "aggregate_z": -0.7474938770358553,
      "relative_deviation": -0.0049151809605429975,
@@ -1873,6 +1888,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.2846257645439376,
      "max_abs_z_observable": 1.3973104646308725,
      "aggregate_z": -1.1845444722452918,
@@ -1995,7 +2011,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 1.8387550687262926,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.8184019818395132,
      "max_abs_z_observable": 0.37564170829928484,
      "aggregate_z": 0.7981209664006595,
      "relative_deviation": 0.003871453995820451,
@@ -2117,7 +2134,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.6831111181040996,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.64147169798931,
      "max_abs_z_observable": 0.05471540754822065,
      "aggregate_z": 0.7202667422121592,
      "relative_deviation": 0.0036641437410460664,
@@ -2239,6 +2257,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.52560441490049,
      "max_abs_z_observable": 1.5591760742352052,
      "aggregate_z": -0.9580776089410786,
@@ -2361,6 +2380,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.4147495920545268,
      "max_abs_z_observable": 0.3174800906163708,
      "aggregate_z": -2.576499508159783,
@@ -2483,8 +2503,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.9961018850026313,
-     "max_abs_z_observable": 0.18948798606443906,
+     "max_abs_z_observable": 0.18892232429534983,
      "aggregate_z": -0.8068294250562948,
      "relative_deviation": -0.006952618403449962,
      "passed": true
@@ -2605,8 +2626,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.01178445369453,
-     "max_abs_z_observable": 1.3747620274260475,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.8387206338821027,
+     "max_abs_z_observable": 1.3438802710804467,
      "aggregate_z": -1.1572916928400772,
      "relative_deviation": -0.0101548316451473,
      "passed": true
@@ -2727,8 +2749,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.3090128748332694,
-     "max_abs_z_observable": 0.6161710175330862,
+     "max_abs_z_observable": 0.6140879646503165,
      "aggregate_z": 0.9280607019756639,
      "relative_deviation": 0.004494849074923257,
      "passed": true
@@ -2849,8 +2872,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.503530777756016,
-     "max_abs_z_observable": 0.3077732262959995,
+     "max_abs_z_observable": 0.3070137226853788,
      "aggregate_z": -1.0042604576650687,
      "relative_deviation": -0.005053964285570922,
      "passed": true
@@ -2971,6 +2995,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.069021945307854,
      "max_abs_z_observable": 2.020904792340215,
      "aggregate_z": -2.0297098802852807,
@@ -3093,8 +3118,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.3512675161615926,
-     "max_abs_z_observable": 1.322830168845569,
+     "max_abs_z_observable": 1.2920787167414522,
      "aggregate_z": -0.9957351052799115,
      "relative_deviation": -0.010369343536434372,
      "passed": true
@@ -3215,6 +3241,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.8381633945114135,
      "max_abs_z_observable": 1.4726170490528105,
      "aggregate_z": -1.167956534202033,
@@ -3337,6 +3364,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.0899490018708162,
      "max_abs_z_observable": 0.4202119729194948,
      "aggregate_z": -1.4297081378523744,
@@ -3459,8 +3487,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.049994650240801,
-     "max_abs_z_observable": 2.0219945992148523,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.9767186075245924,
+     "max_abs_z_observable": 2.009590488920633,
      "aggregate_z": 0.12570640846288508,
      "relative_deviation": 0.0004975018357478156,
      "passed": true
@@ -3581,7 +3610,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.015273005519375,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.845418839184281,
      "max_abs_z_observable": 0.7746545747038845,
      "aggregate_z": -1.115997465168017,
      "relative_deviation": -0.00463924939271898,
@@ -3703,7 +3733,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.973910357802525,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.7330739962376773,
      "max_abs_z_observable": 0.9871102754623957,
      "aggregate_z": -1.892906959853624,
      "relative_deviation": -0.01891539281606114,
@@ -3825,8 +3856,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.7575328349600605,
-     "max_abs_z_observable": 0.3516417129794956,
+     "max_abs_z_observable": 0.34984623765918654,
      "aggregate_z": -0.709201939913823,
      "relative_deviation": -0.0075489975113370855,
      "passed": true
@@ -3947,6 +3979,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.0183157353338443,
      "max_abs_z_observable": 1.8054687771444073,
      "aggregate_z": -1.8339526477523107,
@@ -4069,6 +4102,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.702068314028928,
      "max_abs_z_observable": 1.0176750312210392,
      "aggregate_z": -1.5553661130061975,
@@ -4191,6 +4225,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.4406921346827137,
      "max_abs_z_observable": 0.48846866735542355,
      "aggregate_z": -0.8875433107351727,
@@ -4313,7 +4348,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.224000714669451,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.163165212527171,
      "max_abs_z_observable": 1.5034601033097117,
      "aggregate_z": -0.49392400733703073,
      "relative_deviation": -0.002168458388363881,
@@ -4435,6 +4471,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.30007444942769,
      "max_abs_z_observable": 1.4936116283484995,
      "aggregate_z": -2.125260599599061,
@@ -4558,6 +4595,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.089868409958988,
      "max_abs_z_observable": 2.128349217731032,
      "aggregate_z": -2.0732060076848917,
@@ -4681,8 +4719,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.107890869348262,
-     "max_abs_z_observable": 0.351253281987374,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.052102536151754,
+     "max_abs_z_observable": 0.34991066966327644,
      "aggregate_z": -1.0073967921414044,
      "relative_deviation": -0.009551212638527429,
      "passed": true
@@ -4804,6 +4843,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.174857439684377,
      "max_abs_z_observable": 1.5097347670697918,
      "aggregate_z": -1.2815325392836394,
@@ -4927,8 +4967,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.237440571123077,
-     "max_abs_z_observable": 0.8798523796878048,
+     "max_abs_z_observable": 0.8770491228696542,
      "aggregate_z": -1.0200336848326519,
      "relative_deviation": -0.004527137558723138,
      "passed": true
@@ -5050,8 +5091,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.7313544049697893,
-     "max_abs_z_observable": 0.9612783015137566,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.687899501750425,
+     "max_abs_z_observable": 0.9562316433607115,
      "aggregate_z": 0.3683574040403838,
      "relative_deviation": 0.0017090147959823998,
      "passed": true
@@ -5173,8 +5215,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.4127991690872204,
-     "max_abs_z_observable": 0.6733588668730364,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.1889433955832107,
+     "max_abs_z_observable": 0.6615512147916655,
      "aggregate_z": 1.3648159671792783,
      "relative_deviation": 0.02844958627899752,
      "passed": true
@@ -5295,8 +5338,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.672146121855672,
-     "max_abs_z_observable": 0.9216650899729804,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.4423979441271566,
+     "max_abs_z_observable": 0.8988418008922174,
      "aggregate_z": 0.9150556017209347,
      "relative_deviation": 0.019229835515436777,
      "passed": true
@@ -5417,6 +5461,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.6741184133226634,
      "max_abs_z_observable": 0.6758221026124442,
      "aggregate_z": -0.18060262655826945,
@@ -5539,6 +5584,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.6085433670609355,
      "max_abs_z_observable": 0.4369140686824031,
      "aggregate_z": -1.503396996332713,
@@ -5661,8 +5707,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.3314383048074108,
-     "max_abs_z_observable": 0.24138471653914736,
+     "max_abs_z_observable": 0.24090648262843595,
      "aggregate_z": 0.867766820279722,
      "relative_deviation": 0.008095534525643933,
      "passed": true
@@ -5783,6 +5830,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.7695002280646008,
      "max_abs_z_observable": 0.9504190443013915,
      "aggregate_z": 0.47692229936462227,
@@ -5905,6 +5953,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.3518414681165725,
      "max_abs_z_observable": 1.1301848600133113,
      "aggregate_z": -1.0363103452054958,
@@ -6027,8 +6076,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.2571215466049774,
-     "max_abs_z_observable": 0.3181341067774992,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.1305774891923828,
+     "max_abs_z_observable": 0.3160943244753671,
      "aggregate_z": -0.9250071159168548,
      "relative_deviation": -0.010713920978812519,
      "passed": true
@@ -6149,8 +6199,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.249041719691168,
-     "max_abs_z_observable": 0.6227749443933802,
+     "max_abs_z_observable": 0.617324123313104,
      "aggregate_z": -2.0786535583738592,
      "relative_deviation": -0.017746632326579803,
      "passed": true
@@ -6271,8 +6322,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.0561940254799977,
-     "max_abs_z_observable": 1.6252311942196207,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.849173816450328,
+     "max_abs_z_observable": 1.5884515741601108,
      "aggregate_z": -1.8498457987975312,
      "relative_deviation": -0.015704147983396033,
      "passed": true
@@ -6393,8 +6445,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.6301154139878937,
-     "max_abs_z_observable": 0.3507399813465306,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.5190584378185896,
+     "max_abs_z_observable": 0.3500223424507873,
      "aggregate_z": 1.5842005445853813,
      "relative_deviation": 0.008532712153825894,
      "passed": true
@@ -6515,6 +6568,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.3056236368101217,
      "max_abs_z_observable": 0.5941865230512738,
      "aggregate_z": -0.5547246073016512,
@@ -6637,7 +6691,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.2058882276705543,
+     "signed_weights": false,
+     "max_abs_z_detector": 3.0385130354276346,
      "max_abs_z_observable": 1.3457148332032656,
      "aggregate_z": -0.6526966745479654,
      "relative_deviation": -0.0028088522855160836,
@@ -6759,7 +6814,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.4562186601260594,
+     "signed_weights": false,
+     "max_abs_z_detector": 3.416570829482045,
      "max_abs_z_observable": 1.756940705102659,
      "aggregate_z": -0.8766000592225601,
      "relative_deviation": -0.00388458378257428,
@@ -6881,7 +6937,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.3404377587893186,
+     "signed_weights": false,
+     "max_abs_z_detector": 3.2604573878493883,
      "max_abs_z_observable": 2.5873590638980573,
      "aggregate_z": -1.1515354696052764,
      "relative_deviation": -0.0017917183397874181,
@@ -7003,7 +7060,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.265953577966174,
+     "signed_weights": false,
+     "max_abs_z_detector": 3.1888767422211974,
      "max_abs_z_observable": 2.2929544145535643,
      "aggregate_z": 0.6735030194948446,
      "relative_deviation": 0.0010984079825693271,
@@ -7125,7 +7183,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 1.4969096101905583,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.4202596675533452,
      "max_abs_z_observable": 0.9198263035835662,
      "aggregate_z": -0.04186798017681259,
      "relative_deviation": -0.0006707921614516055,
@@ -7247,7 +7306,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 1.816816141581797,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.7157186334234513,
      "max_abs_z_observable": 1.336892299361491,
      "aggregate_z": -0.4327097119131409,
      "relative_deviation": -0.007199456996306308,
@@ -7369,8 +7429,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.1051815995064356,
-     "max_abs_z_observable": 0.24010749358347638,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.858406233899081,
+     "max_abs_z_observable": 0.23862508732296675,
      "aggregate_z": 1.3569852569595295,
      "relative_deviation": 0.02950961117209938,
      "passed": true
@@ -7491,8 +7552,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 1.8325211899974954,
-     "max_abs_z_observable": 0.894466458610537,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.7422068463297689,
+     "max_abs_z_observable": 0.8709624968674425,
      "aggregate_z": 1.2719306295890738,
      "relative_deviation": 0.029078190453643682,
      "passed": true
@@ -7613,14 +7675,15 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 12.166603338201833,
-     "max_abs_z_observable": 10.84892885964597,
-     "aggregate_z": 18.672486171395697,
-     "relative_deviation": 0.3682402887292766,
-     "passed": false
+     "signed_weights": true,
+     "max_abs_z_detector": 1.8374933494983239,
+     "max_abs_z_observable": 0.08334853891390996,
+     "aggregate_z": 1.0625586513031522,
+     "relative_deviation": 0.024753554296393476,
+     "passed": true
     }
    },
-   "consistency_status": "sampler_defect",
+   "consistency_status": "consistent",
    "kept": true,
    "mechanisms": 221,
    "detectors": 24,
@@ -7735,14 +7798,15 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 10.714657565597136,
-     "max_abs_z_observable": 1.0696955617914126,
-     "aggregate_z": 15.781208381979816,
-     "relative_deviation": 0.3222610916464097,
-     "passed": false
+     "signed_weights": true,
+     "max_abs_z_detector": 2.6797653784617497,
+     "max_abs_z_observable": 0.7727084258171342,
+     "aggregate_z": 1.0417265883418094,
+     "relative_deviation": 0.024621794873328273,
+     "passed": true
     }
    },
-   "consistency_status": "sampler_defect",
+   "consistency_status": "consistent",
    "kept": true,
    "mechanisms": 219,
    "detectors": 24,
@@ -7857,8 +7921,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.4206476765629386,
-     "max_abs_z_observable": 1.316077216816121,
+     "max_abs_z_observable": 1.2768111932248818,
      "aggregate_z": 0.06549520850793648,
      "relative_deviation": 0.001087934811711655,
      "passed": true
@@ -7979,8 +8044,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.1122568885015434,
-     "max_abs_z_observable": 0.2512070232098977,
+     "max_abs_z_observable": 0.24955258365982586,
      "aggregate_z": -1.0996310770250615,
      "relative_deviation": -0.018552894135729803,
      "passed": true
@@ -8101,6 +8167,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.014745714094423,
      "max_abs_z_observable": 0.7090436241722646,
      "aggregate_z": -0.8019007318613457,
@@ -8223,8 +8290,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.3325714183964865,
-     "max_abs_z_observable": 1.277892806733011,
+     "max_abs_z_observable": 1.253200097905176,
      "aggregate_z": -0.8228675955174186,
      "relative_deviation": -0.010299555759963441,
      "passed": true
@@ -8345,8 +8413,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.8461480038521185,
-     "max_abs_z_observable": 0.4933553801469552,
+     "max_abs_z_observable": 0.4880464052349332,
      "aggregate_z": -0.5903652173606034,
      "relative_deviation": -0.01011311257936498,
      "passed": true
@@ -8467,6 +8536,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.766634199696565,
      "max_abs_z_observable": 0.38390059181063096,
      "aggregate_z": -0.5218704035480023,
@@ -8589,6 +8659,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.052895609535685,
      "max_abs_z_observable": 0.02188040106192112,
      "aggregate_z": -0.6874933820736808,
@@ -8711,6 +8782,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.4435329207919216,
      "max_abs_z_observable": 0.8475565641115747,
      "aggregate_z": -1.4044799428089743,
@@ -8833,6 +8905,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.186543788046615,
      "max_abs_z_observable": 0.7596331281885369,
      "aggregate_z": 0.24564355165580956,
@@ -8955,8 +9028,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.3608583078046985,
-     "max_abs_z_observable": 1.7540898795219184,
+     "max_abs_z_observable": 1.6644783234845022,
      "aggregate_z": 0.08679286686337935,
      "relative_deviation": 0.002043039484082687,
      "passed": true
@@ -9077,8 +9151,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.5335416358345277,
-     "max_abs_z_observable": 1.7178923989139967,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.4013213424188593,
+     "max_abs_z_observable": 1.6713433435574305,
      "aggregate_z": 0.3027073438705808,
      "relative_deviation": 0.005466730777858642,
      "passed": true
@@ -9199,6 +9274,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.826546887450873,
      "max_abs_z_observable": 0.3070791709880187,
      "aggregate_z": -1.36732183281306,
@@ -9321,8 +9397,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.1424369204355687,
-     "max_abs_z_observable": 1.6823332165440774,
+     "max_abs_z_observable": 1.6401336051121276,
      "aggregate_z": -1.0867220099773744,
      "relative_deviation": -0.016692416541582933,
      "passed": true
@@ -9443,8 +9520,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.6505421423508466,
-     "max_abs_z_observable": 0.165838547995091,
+     "max_abs_z_observable": 0.16493761197557374,
      "aggregate_z": -0.620451597091644,
      "relative_deviation": -0.010286295550359648,
      "passed": true
@@ -9565,8 +9643,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 1.848301356178807,
-     "max_abs_z_observable": 0.08216534423524802,
+     "signed_weights": false,
+     "max_abs_z_detector": 1.7265006320229133,
+     "max_abs_z_observable": 0.08207314696877413,
      "aggregate_z": 0.8059304450082062,
      "relative_deviation": 0.012918763080047357,
      "passed": true
@@ -9687,8 +9766,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.4457751783311603,
-     "max_abs_z_observable": 1.7872707273657542,
+     "max_abs_z_observable": 1.690388055029784,
      "aggregate_z": -1.1328241861806962,
      "relative_deviation": -0.020027031850136323,
      "passed": true
@@ -9809,7 +9889,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.7774334564908307,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.544213359197123,
      "max_abs_z_observable": 0.07620652448919905,
      "aggregate_z": 2.997020598732437,
      "relative_deviation": 0.05165957416858569,
@@ -9931,6 +10012,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.297017668307857,
      "max_abs_z_observable": 1.457119885723626,
      "aggregate_z": -1.6625984157400064,
@@ -10053,8 +10135,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 7.166199107351082,
-     "max_abs_z_observable": 3.75433673823338,
+     "signed_weights": false,
+     "max_abs_z_detector": 5.720929662108909,
+     "max_abs_z_observable": 3.41116769888555,
      "aggregate_z": 9.693448382726922,
      "relative_deviation": 0.27497501659370216,
      "passed": false
@@ -10083,8 +10166,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 7.701207435359923,
-     "max_abs_z_observable": 2.9357851877533077,
+     "signed_weights": false,
+     "max_abs_z_detector": 5.808185360428909,
+     "max_abs_z_observable": 2.6872633202278546,
      "aggregate_z": 9.358149346662,
      "relative_deviation": 0.2815267153123522,
      "passed": false
@@ -10113,8 +10197,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 25.703804203959113,
-     "max_abs_z_observable": 20.172215915758823,
+     "signed_weights": false,
+     "max_abs_z_detector": 15.278260448531134,
+     "max_abs_z_observable": 13.85795132427901,
      "aggregate_z": 30.023774536635855,
      "relative_deviation": 1.1372384795926451,
      "passed": false
@@ -10143,8 +10228,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 31.251401572947415,
-     "max_abs_z_observable": 19.758144048723945,
+     "signed_weights": false,
+     "max_abs_z_detector": 16.558584094535284,
+     "max_abs_z_observable": 13.068648899464664,
      "aggregate_z": 29.633773168125234,
      "relative_deviation": 1.1615462202190208,
      "passed": false
@@ -10173,6 +10259,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.9884786729837347,
      "max_abs_z_observable": 0.9304944332268854,
      "aggregate_z": -0.9514393684084586,
@@ -10295,8 +10382,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.307578665094421,
-     "max_abs_z_observable": 0.702324669516342,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.2169209066013686,
+     "max_abs_z_observable": 0.6970844748901548,
      "aggregate_z": -0.6969926808931315,
      "relative_deviation": -0.004459144058460707,
      "passed": true
@@ -10417,7 +10505,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.6844445462429003,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.4635342506556976,
      "max_abs_z_observable": 0.8244478707998628,
      "aggregate_z": -1.7094442387505568,
      "relative_deviation": -0.01546641345518951,
@@ -10539,7 +10628,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.50999540923743,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.3023822934180673,
      "max_abs_z_observable": 1.337623954954422,
      "aggregate_z": 0.3403139574911609,
      "relative_deviation": 0.0032320545742787754,
@@ -10661,14 +10751,15 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 14.842066703744175,
-     "max_abs_z_observable": 14.47569495000559,
-     "aggregate_z": 43.10732448337222,
-     "relative_deviation": 0.3571695204967342,
-     "passed": false
+     "signed_weights": true,
+     "max_abs_z_detector": 2.3907683321017985,
+     "max_abs_z_observable": 0.4380557501537796,
+     "aggregate_z": -0.030168583196997886,
+     "relative_deviation": -0.0006240720072268058,
+     "passed": true
     }
    },
-   "consistency_status": "sampler_defect",
+   "consistency_status": "consistent",
    "kept": true,
    "mechanisms": 1679,
    "detectors": 120,
@@ -10783,14 +10874,15 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 14.006110475748539,
-     "max_abs_z_observable": 1.3317183243268,
-     "aggregate_z": 40.58538703544827,
-     "relative_deviation": 0.343250981562355,
-     "passed": false
+     "signed_weights": true,
+     "max_abs_z_detector": 2.7228767553396005,
+     "max_abs_z_observable": 2.16958149230902,
+     "aggregate_z": 1.6373387693451606,
+     "relative_deviation": 0.03291173136279402,
+     "passed": true
     }
    },
-   "consistency_status": "sampler_defect",
+   "consistency_status": "consistent",
    "kept": true,
    "mechanisms": 1677,
    "detectors": 120,
@@ -10905,7 +10997,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.4972273416404445,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.3936764613335355,
      "max_abs_z_observable": 0.5989851938074324,
      "aggregate_z": 0.10709735397538808,
      "relative_deviation": 0.0007835339257999951,
@@ -11027,8 +11120,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.3912612629382908,
-     "max_abs_z_observable": 0.9770297155376927,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.2224660671185106,
+     "max_abs_z_observable": 0.962143620082401,
      "aggregate_z": -1.2480335420948114,
      "relative_deviation": -0.00926519256549041,
      "passed": true
@@ -11149,7 +11243,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.2078691890304456,
+     "signed_weights": false,
+     "max_abs_z_detector": 3.0016241968818322,
      "max_abs_z_observable": 1.582460117950574,
      "aggregate_z": -0.03020432213430618,
      "relative_deviation": -0.00017258746810167036,
@@ -11271,8 +11366,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.050825932692388,
-     "max_abs_z_observable": 2.078588662046163,
+     "max_abs_z_observable": 2.038706157067221,
      "aggregate_z": 0.2388945403956138,
      "relative_deviation": 0.0013648709760560873,
      "passed": true
@@ -11393,7 +11489,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.3759516007824995,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.2580455614067123,
      "max_abs_z_observable": 0.12064086233887551,
      "aggregate_z": -0.4420521083005196,
      "relative_deviation": -0.0033562147336871906,
@@ -11515,8 +11612,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.362332336080699,
-     "max_abs_z_observable": 1.2690661010321391,
+     "max_abs_z_observable": 1.246682779310347,
      "aggregate_z": -1.0531606005467076,
      "relative_deviation": -0.008174573759028414,
      "passed": true
@@ -11637,8 +11735,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.8269220054205175,
-     "max_abs_z_observable": 1.7208621586546609,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.62757559428527,
+     "max_abs_z_observable": 1.7118820330761133,
      "aggregate_z": -0.7817508471799628,
      "relative_deviation": -0.003255397929630144,
      "passed": true
@@ -11759,8 +11858,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.5108287187795995,
-     "max_abs_z_observable": 0.15981503541882222,
+     "max_abs_z_observable": 0.15934894010721604,
      "aggregate_z": -1.026390360297246,
      "relative_deviation": -0.00457891130948207,
      "passed": true
@@ -11881,7 +11981,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.959313707455644,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.732004957426239,
      "max_abs_z_observable": 1.3733592016327232,
      "aggregate_z": 0.9662341808411635,
      "relative_deviation": 0.009442740175265474,
@@ -12003,7 +12104,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.6849841452415744,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.4359526416728667,
      "max_abs_z_observable": 0.6677832321901472,
      "aggregate_z": 0.6515138878158129,
      "relative_deviation": 0.006509377019265683,
@@ -12125,8 +12227,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 7.799973656518323,
-     "max_abs_z_observable": 0.9336174575752836,
+     "signed_weights": false,
+     "max_abs_z_detector": 6.839244511565433,
+     "max_abs_z_observable": 0.9266200697754314,
      "aggregate_z": 9.065538188035298,
      "relative_deviation": 0.07419000661544062,
      "passed": false
@@ -12155,7 +12258,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.6327143852453414,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.452309747896689,
      "max_abs_z_observable": 0.27247497858118996,
      "aggregate_z": -0.49612639720499613,
      "relative_deviation": -0.003885690451548629,
@@ -12277,7 +12381,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.7883984418867294,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.6717223162678287,
      "max_abs_z_observable": 0.04871898876765343,
      "aggregate_z": 0.615245559675243,
      "relative_deviation": 0.0038978922312469244,
@@ -12399,7 +12504,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 3.1925972151851663,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.8455955637846366,
      "max_abs_z_observable": 0.8619613613084778,
      "aggregate_z": -0.5688334625042123,
      "relative_deviation": -0.0036808745183452007,
@@ -12521,6 +12627,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.7824430719659725,
      "max_abs_z_observable": 2.3103286022814364,
      "aggregate_z": -0.9712291557503742,
@@ -12643,6 +12750,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.9507112787587344,
      "max_abs_z_observable": 0.5868677160357413,
      "aggregate_z": 1.2239954247341176,
@@ -12765,7 +12873,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.7788647135047406,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.5160076915389293,
      "max_abs_z_observable": 0.33585601565714335,
      "aggregate_z": 1.0902411687210636,
      "relative_deviation": 0.00801941689660457,
@@ -12887,8 +12996,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.517104873835644,
-     "max_abs_z_observable": 0.47979605133856074,
+     "max_abs_z_observable": 0.477487470645746,
      "aggregate_z": 0.40346890895146487,
      "relative_deviation": 0.0032104254593812165,
      "passed": true
@@ -13009,8 +13119,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 14.700994746492333,
-     "max_abs_z_observable": 4.72387303068637,
+     "signed_weights": false,
+     "max_abs_z_detector": 10.330278502238672,
+     "max_abs_z_observable": 4.392787938074191,
      "aggregate_z": 27.3574059873406,
      "relative_deviation": 0.4066294351335873,
      "passed": false
@@ -13039,8 +13150,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 18.3922750470974,
-     "max_abs_z_observable": 6.447669784509887,
+     "signed_weights": false,
+     "max_abs_z_detector": 11.170455286020882,
+     "max_abs_z_observable": 5.803453373106888,
      "aggregate_z": 27.75637522607876,
      "relative_deviation": 0.42917031870583955,
      "passed": false
@@ -13069,8 +13181,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 49.13021382081093,
-     "max_abs_z_observable": 31.203429726189484,
+     "signed_weights": false,
+     "max_abs_z_detector": 24.63834742669017,
+     "max_abs_z_observable": 22.10884931325334,
      "aggregate_z": 78.04655487731061,
      "relative_deviation": 1.7419431774099774,
      "passed": false
@@ -13099,8 +13212,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 52.78210110932258,
-     "max_abs_z_observable": 30.8917051216014,
+     "signed_weights": false,
+     "max_abs_z_detector": 24.28688668078245,
+     "max_abs_z_observable": 21.393998619850024,
      "aggregate_z": 74.14159513957212,
      "relative_deviation": 1.6204615207868116,
      "passed": false
@@ -13129,7 +13243,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.1570298518618043,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.1257617162037135,
      "max_abs_z_observable": 0.5901481247715535,
      "aggregate_z": -0.3414076335099198,
      "relative_deviation": -0.001368475769346622,
@@ -13252,6 +13367,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 3.342881815059228,
      "max_abs_z_observable": 1.3695508742207778,
      "aggregate_z": -1.9314368305226095,
@@ -13375,6 +13491,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.848016188949909,
      "max_abs_z_observable": 1.7026456144196969,
      "aggregate_z": -0.8140783230677147,
@@ -13498,8 +13615,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.754318311825756,
-     "max_abs_z_observable": 0.8517019200401048,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.629591051746606,
+     "max_abs_z_observable": 0.8424125432173939,
      "aggregate_z": 0.597489462172188,
      "relative_deviation": 0.0070952313597218986,
      "passed": true
@@ -13621,14 +13739,15 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 15.787786714917921,
-     "max_abs_z_observable": 15.301357602595692,
-     "aggregate_z": 29.16914267949314,
-     "relative_deviation": 0.2782082770646803,
-     "passed": false
+     "signed_weights": true,
+     "max_abs_z_detector": 2.170522616835312,
+     "max_abs_z_observable": 1.803720586598896,
+     "aggregate_z": 0.18063917269525703,
+     "relative_deviation": 0.0032850807384072755,
+     "passed": true
     }
    },
-   "consistency_status": "sampler_defect",
+   "consistency_status": "consistent",
    "kept": true,
    "mechanisms": 1722,
    "detectors": 54,
@@ -13744,14 +13863,15 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 14.911055862550675,
-     "max_abs_z_observable": 1.0161385903979692,
-     "aggregate_z": 21.710408672176428,
-     "relative_deviation": 0.2022841005513205,
-     "passed": false
+     "signed_weights": true,
+     "max_abs_z_detector": 2.2499096558967095,
+     "max_abs_z_observable": 0.36189400925316445,
+     "aggregate_z": -1.7244674650897376,
+     "relative_deviation": -0.02944724870496218,
+     "passed": true
     }
    },
-   "consistency_status": "sampler_defect",
+   "consistency_status": "consistent",
    "kept": true,
    "mechanisms": 1722,
    "detectors": 54,
@@ -13867,6 +13987,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.193865817451369,
      "max_abs_z_observable": 2.022780793528463,
      "aggregate_z": -1.575577166523563,
@@ -13990,6 +14111,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.46310164642523,
      "max_abs_z_observable": 2.207101291513517,
      "aggregate_z": -1.3980652121408874,
@@ -14113,7 +14235,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.16294714610761,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.1086254889160627,
      "max_abs_z_observable": 1.0673282233030643,
      "aggregate_z": -0.04587004285829225,
      "relative_deviation": -0.00036314913881740907,
@@ -14236,7 +14359,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.373900083903106,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.2981199456247596,
      "max_abs_z_observable": 1.9086136057528331,
      "aggregate_z": -1.1226582435970849,
      "relative_deviation": -0.008879471409408035,
@@ -14359,8 +14483,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.169245524051095,
-     "max_abs_z_observable": 0.8817163778288292,
+     "max_abs_z_observable": 0.8732131012992189,
      "aggregate_z": -1.1468986171078208,
      "relative_deviation": -0.010931352960948715,
      "passed": true
@@ -14482,6 +14607,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.7375191977385285,
      "max_abs_z_observable": 2.74460600372717,
      "aggregate_z": -1.4933233901003038,
@@ -14605,8 +14731,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.3893382014551583,
-     "max_abs_z_observable": 0.7934212569280954,
+     "max_abs_z_observable": 0.791101658444689,
      "aggregate_z": -0.2181292875485906,
      "relative_deviation": -0.0009852215895532757,
      "passed": true
@@ -14728,8 +14855,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 1.9216066661849858,
-     "max_abs_z_observable": 1.5197319536574059,
+     "max_abs_z_observable": 1.4887145078296589,
      "aggregate_z": 0.6214226877439749,
      "relative_deviation": 0.0031978654547624163,
      "passed": true
@@ -14851,7 +14979,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.084040015004169,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.005539656305029,
      "max_abs_z_observable": 1.2160495182044282,
      "aggregate_z": 0.44005658305987566,
      "relative_deviation": 0.005405898382462748,
@@ -14974,6 +15103,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.6557843915278077,
      "max_abs_z_observable": 1.376132773419553,
      "aggregate_z": 0.9859132886712412,
@@ -15097,8 +15227,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 19.913960486252495,
-     "max_abs_z_observable": 3.4016495057050973,
+     "signed_weights": false,
+     "max_abs_z_detector": 16.757773648995176,
+     "max_abs_z_observable": 3.329206241314898,
      "aggregate_z": 18.95603631612456,
      "relative_deviation": 0.1686950042899411,
      "passed": false
@@ -15127,6 +15258,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.1457159421920418,
      "max_abs_z_observable": 0.8182772734678023,
      "aggregate_z": -0.08214832995843213,
@@ -15250,6 +15382,7 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.2430362031181352,
      "max_abs_z_observable": 1.4020013259455848,
      "aggregate_z": -0.3318150305463793,
@@ -15373,8 +15506,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 10.436750344017735,
-     "max_abs_z_observable": 1.8314665172741007,
+     "signed_weights": false,
+     "max_abs_z_detector": 9.680303304472472,
+     "max_abs_z_observable": 1.7867223954087041,
      "aggregate_z": 11.537051300936604,
      "relative_deviation": 0.0859032936132118,
      "passed": false
@@ -15403,7 +15537,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.923016445964979,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.780212413543834,
      "max_abs_z_observable": 0.8436626898185258,
      "aggregate_z": 1.743881503201533,
      "relative_deviation": 0.013606910537852457,
@@ -15526,8 +15661,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
+     "signed_weights": false,
      "max_abs_z_detector": 2.3134828845824527,
-     "max_abs_z_observable": 0.6711513357890136,
+     "max_abs_z_observable": 0.6647907270693416,
      "aggregate_z": -0.784817284040476,
      "relative_deviation": -0.006683582839988045,
      "passed": true
@@ -15649,7 +15785,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 6.135842673437325,
+     "signed_weights": false,
+     "max_abs_z_detector": 5.704982123730028,
      "max_abs_z_observable": 0.994480748131011,
      "aggregate_z": 2.5248887998784175,
      "relative_deviation": 0.02347637011379855,
@@ -15679,7 +15816,8 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 2.3964798923770307,
+     "signed_weights": false,
+     "max_abs_z_detector": 2.2974484119262075,
      "max_abs_z_observable": 0.9748152211753924,
      "aggregate_z": 0.9063080276055795,
      "relative_deviation": 0.008340469416478369,
@@ -15802,8 +15940,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 13.056200805157438,
-     "max_abs_z_observable": 8.067291951878207,
+     "signed_weights": false,
+     "max_abs_z_detector": 10.723265271284609,
+     "max_abs_z_observable": 7.334010407491069,
      "aggregate_z": 20.203218407884894,
      "relative_deviation": 0.316206432147045,
      "passed": false
@@ -15832,8 +15971,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 26.46777878712574,
-     "max_abs_z_observable": 9.017594745416508,
+     "signed_weights": false,
+     "max_abs_z_detector": 13.987722117839175,
+     "max_abs_z_observable": 8.050866222322547,
      "aggregate_z": 24.37158412995756,
      "relative_deviation": 0.4293675064200344,
      "passed": false
@@ -15862,8 +16002,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 60.48836404929293,
-     "max_abs_z_observable": 34.11631550586152,
+     "signed_weights": false,
+     "max_abs_z_detector": 32.5349745800289,
+     "max_abs_z_observable": 25.12700719014008,
      "aggregate_z": 72.07924504499236,
      "relative_deviation": 1.4814238292830577,
      "passed": false
@@ -15892,8 +16033,9 @@
     "consistency": {
      "shots": 20000,
      "seed": 20261218,
-     "max_abs_z_detector": 44.15012564419611,
-     "max_abs_z_observable": 34.90632764986031,
+     "signed_weights": false,
+     "max_abs_z_detector": 27.579082401780767,
+     "max_abs_z_observable": 25.265214931640745,
      "aggregate_z": 63.79379496329804,
      "relative_deviation": 1.2573073535629415,
      "passed": false

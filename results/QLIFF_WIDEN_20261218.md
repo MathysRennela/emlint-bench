@@ -13,8 +13,8 @@
 > - **Producer:** `python -I campaigns/run_qliff_widen_20261218.py` (wall time
 >   about 9 s). It reuses the first ingest script's helpers.
 > - **Environment:** emlint-dev dev tree
->   `2332adbaff2219038e2e786318eccff70cb28978` (pyproject 0.2.8; emlint-dev
->   `main` after #490), qliff 1.0.0, stim 1.16.0, Python 3.12.13, macOS 26.6
+>   `956ae7df769aa0e89cbede9590f836a728f4c22c` (pyproject 0.2.8; emlint-dev
+>   `main` after #492), qliff 1.0.0, stim 1.16.0, Python 3.12.13, macOS 26.6
 >   arm64.
 > - **Evidence:**
 >   - `workloads/qliff/widen_20261218/`: 137 DEMs, 11 Stim circuits and
@@ -38,8 +38,19 @@
 - It fails at more than 5 standard errors on any detector, any observable, or
   the per-shot total of detection events. The total's variance is empirical,
   because detectors are correlated.
+- Rates and variances are weighted by `shots.weights`. GAD with
+  `exact=True` samples by quasi-probability, giving shots with signed weights
+  (±1.02), and an unweighted mean of those is biased.
 - A failure says the producer contradicts itself, not which side is wrong, so
   every failure class was adjudicated against an oracle (below) or excluded.
+
+**Correction (2026-12-18, before merge).** A first version of this gate took
+unweighted means. It flagged GAD as a "sampler defect": the DEM was 20–37%
+below the sampler, and a density-matrix replay agreed with the DEM. Weighted,
+the sampler agrees with both. On |+⟩ through H, X, MX it gives
+0.00573 ± 0.0002 against the density matrix's 0.00595, and on the surface code
+d=3 it is within 0.1% of the DEM. There is no qliff defect. The six GAD
+entries now pass the gate as ordinary consistent entries.
 
 **Corpus additions:**
 
@@ -53,8 +64,7 @@
 
 | Class | Entries | Producer disagreement | Adjudication | In corpus? |
 |---|---|---|---|---|
-| Everything not listed below | 120 native and noise entries | within 5 standard errors | consistent | yes |
-| `gad`, `GAD(1e-3, p=0.9)` with `exact=True` | 6 (all codes and bases) | sampler is 20–37% above the DEM (aggregate z 16–43) | **sampler defect.** An independent density-matrix replay of qliff's own compiled op sequence, with textbook GAD Kraus operators, reproduces the DEM exactly: on \|+⟩ through H, X, MX both give 0.00595, against the exact sampler's 0.0154 (400k shots). Through H, X⁴, MX: 0.01328 against 0.0365. With `exact=False` the sampler and DEM agree. The fault is in qliff's exact sampler for superposed states (coherences decay too fast); populations agree. | yes, DEM kept, with a note |
+| Everything not listed below | 126 native and noise entries, including the 6 GAD entries | within 5 standard errors | consistent | yes |
 | `leakage`, `loss` | 12 | sampler shows 28–43% (leakage) and 113–174% (loss) more detection events | **DEM omits the noise.** `dem()` returns a model bit-identical to the baseline without the piece, with no `Unsupported` and no warning. | no |
 | `zz` (surface d=5 X, color X), `stark` (color Z), `turn` (color X) | 4 | +2% to +17% (aggregate z 2.5–19) | **unadjudicated.** These are coherent pieces, which qliff's DEM prices as an incoherent approximation (the paper keeps interference to fourth order), and no small exact oracle was available. The same pieces pass on the other code and basis combinations. | no, excluded; the kept coherent entries carry a note |
 
@@ -81,8 +91,5 @@ color entries fail at 0.4p, as in the first ingest.
 - The consistency gate resolves about 5 standard errors at 20,000 shots. A
   DEM that passes can still differ from the producer's sampler below that
   resolution, which matters most for the coherent pieces.
-- The GAD oracle covers one- and two-qubit circuits. That the multi-qubit GAD
-  DEMs are right is an inference from the per-site pricing being verified, not
-  a separate check.
 - The coordinates of every qliff DEM are lost on qliff's text path, as in the
   first ingest.

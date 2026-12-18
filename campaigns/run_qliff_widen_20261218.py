@@ -13,17 +13,17 @@ New in this campaign: a fourth intake gate, **producer consistency**.
 - It fails when any detector or observable is more than Z_MAX standard errors
   off, or when the per-shot total of detection events is. The variance of
   the total is the empirical one, because detectors are correlated.
+- Rates are weighted by `shots.weights`. A channel sampled exactly, such as
+  GAD with exact=True, returns quasi-probability shots with signed weights;
+  an unweighted mean of them is biased. A first version of this gate used
+  unweighted means and wrongly flagged GAD as a sampler defect. The weighted
+  rates match the DEM and an independent density-matrix calculation.
 
 A failure means the DEM and the producer's sampler disagree, not which one is
 wrong. Each failure class is adjudicated against an independent oracle
 (ADJUDICATIONS). The class is applied only while the gate's verdict matches
 the adjudicated one, so drift is never relabelled silently.
 
-- `gad`, generalized amplitude damping with exact=True: **the sampler is
-  wrong**. An independent density-matrix replay of qliff's own compiled op
-  sequence with textbook GAD Kraus operators reproduces the DEM's rates
-  exactly. On |+> through H, X, MX it gives 0.00595, equal to the DEM, while
-  qliff's exact sampler gives 0.0154. The DEMs are kept.
 - `leakage` and `loss`: **the DEM omits the noise**. `dem()` returns a model
   bit-identical to the no-leakage baseline, with no `Unsupported` and no
   warning, while the sampler shows 3.6x (leakage) and 9.5x (loss) more
@@ -209,19 +209,6 @@ DIFFERENTIAL = [
 # Consistency-gate failures, adjudicated against an independent oracle (see the
 # module docstring). keep: whether the DEM is written to the corpus.
 ADJUDICATIONS = {
-    "gad": {
-        "verdict": "sampler_defect",
-        "keep": True,
-        "note": (
-            "qliff's DEM and its exact sampler disagree. An independent "
-            "density-matrix replay of qliff's compiled op sequence, with textbook "
-            "GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: "
-            "P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, "
-            "X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k "
-            "shots). With exact=False the sampler and DEM agree. The DEM is kept; "
-            "the defect is in the producer's exact sampler for superposed states."
-        ),
-    },
     "leakage": {
         "verdict": "dem_omits_noise",
         "keep": False,
@@ -281,23 +268,34 @@ def predicted(dem: Any) -> tuple[np.ndarray, np.ndarray]:
 
 
 def consistency(circuit: Any, dem: Any) -> dict[str, Any]:
+    """Compare DEM-predicted rates with qliff's sampler.
+
+    A channel sampled exactly (for example GAD with exact=True) returns
+    quasi-probability shots with signed weights (`shots.weighted`). The rates
+    and their variances are then weighted means; an unweighted mean of such
+    shots is biased.
+    """
     qd, qo = predicted(dem)
     shots = circuit.sample(CONSISTENCY_SHOTS, seed=SEED)
-    od = shots.detectors.mean(0)
-    oo = shots.observables.mean(0)
+    w = np.asarray(shots.weights, dtype=float)
+    wd = w[:, None] * shots.detectors
+    wo = w[:, None] * shots.observables
+    od, oo = wd.mean(0), wo.mean(0)
 
-    def z(o: np.ndarray, q: np.ndarray) -> np.ndarray:
-        sd = np.sqrt(np.maximum(q * (1 - q), 1 / CONSISTENCY_SHOTS) / CONSISTENCY_SHOTS)
+    def z(wx: np.ndarray, o: np.ndarray, q: np.ndarray) -> np.ndarray:
+        var = np.maximum((wx**2).mean(0) - o**2, q * (1 - q))
+        sd = np.sqrt(np.maximum(var, 1 / CONSISTENCY_SHOTS) / CONSISTENCY_SHOTS)
         return (o - q) / sd
 
-    zd, zo = z(od, qd), z(oo, qo)
-    total = shots.detectors.sum(1).astype(float)
+    zd, zo = z(wd, od, qd), z(wo, oo, qo)
+    total = w * shots.detectors.sum(1)
     agg = (total.mean() - qd.sum()) / max(
         total.std(ddof=1) / np.sqrt(CONSISTENCY_SHOTS), 1e-12
     )
     out = {
         "shots": CONSISTENCY_SHOTS,
         "seed": SEED,
+        "signed_weights": bool(shots.weighted),
         "max_abs_z_detector": float(np.abs(zd).max()) if len(zd) else 0.0,
         "max_abs_z_observable": float(np.abs(zo).max()) if len(zo) else 0.0,
         "aggregate_z": float(agg),

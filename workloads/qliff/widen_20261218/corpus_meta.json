@@ -765,8 +765,7 @@
     "expected_result": "all_pass",
     "bug_class_exercised": null,
     "adjudication": "clean",
-    "dem_sha256": "4a892ff2b77b55e7de6fdd095b87120896772f76d71f7759f99d0a992eadc6f3",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states."
+    "dem_sha256": "4a892ff2b77b55e7de6fdd095b87120896772f76d71f7759f99d0a992eadc6f3"
   },
   "noise_surface_d3_r3_z_gad": {
     "file": "workloads/qliff/widen_20261218/noise_surface_d3_r3_z_gad.dem",
@@ -778,8 +777,7 @@
     "expected_result": "all_pass",
     "bug_class_exercised": null,
     "adjudication": "clean",
-    "dem_sha256": "e40d015d823544432b18bb74dfb9816da1fdb368386f4b9bf72a7750552cc2cd",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states."
+    "dem_sha256": "e40d015d823544432b18bb74dfb9816da1fdb368386f4b9bf72a7750552cc2cd"
   },
   "noise_surface_d3_r3_x_reset_fail": {
     "file": "workloads/qliff/widen_20261218/noise_surface_d3_r3_x_reset_fail.dem",
@@ -1063,8 +1061,7 @@
     "expected_result": "all_pass",
     "bug_class_exercised": null,
     "adjudication": "clean",
-    "dem_sha256": "1857c23b388c4d1d6d4571f56d409fc2ebd2b077de4668954294517f70efc146",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states."
+    "dem_sha256": "1857c23b388c4d1d6d4571f56d409fc2ebd2b077de4668954294517f70efc146"
   },
   "noise_surface_d5_r5_z_gad": {
     "file": "workloads/qliff/widen_20261218/noise_surface_d5_r5_z_gad.dem",
@@ -1076,8 +1073,7 @@
     "expected_result": "all_pass",
     "bug_class_exercised": null,
     "adjudication": "clean",
-    "dem_sha256": "85182d5dbd4e2b042c73afdfd2c5fe7ceeb542d27318ef0a9cb976cf4efe1090",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states."
+    "dem_sha256": "85182d5dbd4e2b042c73afdfd2c5fe7ceeb542d27318ef0a9cb976cf4efe1090"
   },
   "noise_surface_d5_r5_x_reset_fail": {
     "file": "workloads/qliff/widen_20261218/noise_surface_d5_r5_x_reset_fail.dem",
@@ -1357,8 +1353,8 @@
     "bug_class_exercised": null,
     "adjudication": "expected_structure",
     "dem_sha256": "86ab9cb65b04c4562c8f2814ae3624860d011d9cafe864425975bc1f6be6d699",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states. qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
-    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_z_gad": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_z_gad.dem",
@@ -1371,8 +1367,8 @@
     "bug_class_exercised": null,
     "adjudication": "expected_structure",
     "dem_sha256": "664fd61b9393a53b54aa6626faa44203f8dd2fc71f1090965c7dff4fc0230e27",
-    "note": "qliff's DEM and its exact sampler disagree. An independent density-matrix replay of qliff's compiled op sequence, with textbook GAD Kraus operators (gamma=0.01, p=0.9), matches the DEM exactly: P(flip) = 0.00595 on |+> through H, X, MX and 0.01328 through H, X^4, MX, while the exact sampler gives 0.0154 and 0.0365 (400k shots). With exact=False the sampler and DEM agree. The DEM is kept; the defect is in the producer's exact sampler for superposed states. qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18.",
-    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027"
+    "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+    "note": "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 undetectable-logical witness against d=3): the hook pattern of E-012 in qliff's own circuit. Adjudicated EXPECTED STRUCTURE by the maintainer, 2026-12-18."
   },
   "noise_hex_color_d3_r3_x_reset_fail": {
     "file": "workloads/qliff/widen_20261218/noise_hex_color_d3_r3_x_reset_fail.dem",
