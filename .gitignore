@@ -6,3 +6,5 @@ results/.tmp/
 workloads/scalerqec/
 .cache/
 workloads/trust_corpus/
+workloads/qliff/widen_20261218/*
+!workloads/qliff/widen_20261218/corpus_meta.json

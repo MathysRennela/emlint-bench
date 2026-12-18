@@ -17,12 +17,17 @@
 >   `main` after #492), qliff 1.0.0, stim 1.16.0, Python 3.12.13, macOS 26.6
 >   arm64.
 > - **Evidence:**
->   - `workloads/qliff/widen_20261218/`: 137 DEMs, 11 Stim circuits and
->     `corpus_meta.json`, 10 MB in all. Re-running reproduces the DEM
->     hashes; this was spot-checked on two entries, including the gross
->     code.
+>   - `workloads/qliff/widen_20261218/corpus_meta.json`: the sha256 of each
+>     of the 137 DEMs. **The DEMs and the 11 Stim circuits (10 MB) are not
+>     committed**; they are regenerable and git-ignored.
+>     `python -I campaigns/run_qliff_widen_20261218.py --verify` rebuilds
+>     them in about 5 s and checks every hash. All 137 rebuilt
+>     byte-identical, and a corrupted hash is reported as a mismatch.
 >   - `results/QLIFF_WIDEN_20261218.json`: every gate and check result,
->     including the entries that were not kept.
+>     including the entries that were not kept, in a compact layout.
+>     Non-passing results are in full; passes keep name, status and
+>     severity; skips point into a shared `skip_reasons` table; one case per
+>     line. The original 590 KB file's sha256 is kept in `compacted_from`.
 >   - `results/RUN_LOG.jsonl`: 137 rows appended (`qliff-widen-20261218-*`).
 > - **Relationship:** extends `QLIFF_INGEST_20261218`; supersedes nothing.
 

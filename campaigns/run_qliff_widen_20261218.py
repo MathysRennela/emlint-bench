@@ -38,11 +38,15 @@ Tiers:
 
 Outputs:
 - `workloads/qliff/widen_20261218/`: the DEMs, the Stim circuits and
-  `corpus_meta.json`;
+  `corpus_meta.json`. Only `corpus_meta.json` is committed; the DEMs and
+  circuits are regenerable and git-ignored (`--verify` rebuilds them);
 - `results/QLIFF_WIDEN_20261218.json`;
 - rows appended to `results/RUN_LOG.jsonl`.
 
-Usage: python -I campaigns/run_qliff_widen_20261218.py   (needs qliff==1.0.0)
+Usage: python -I campaigns/run_qliff_widen_20261218.py [--verify | --compact-existing]
+(needs qliff==1.0.0). --verify rebuilds the DEMs, which are not committed, and
+checks each against corpus_meta.json; --compact-existing rewrites an old
+results JSON in the compact layout.
 """
 
 from __future__ import annotations
@@ -643,7 +647,7 @@ def main() -> int:
         "wall_seconds": wall,
         "cases": rows,
     }
-    RESULT_JSON.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
+    write_report(RESULT_JSON, compact_report(report))
     with RUN_LOG.open("a", encoding="utf-8") as log:
         for r in rows:
             if not r["kept"]:
@@ -685,5 +689,113 @@ def main() -> int:
     return 1 if unadjudicated else 0
 
 
+def compact_report(report: dict[str, Any]) -> dict[str, Any]:
+    """Keep non-passing check results in full. A pass keeps its name, status
+    and severity. A skip points into a shared `skip_reasons` table."""
+    reasons: dict[str, str] = {}
+    keys: dict[str, str] = {}
+
+    def record(r: dict[str, Any]) -> dict[str, Any]:
+        if r.get("passed"):
+            return {k: r[k] for k in ("name", "status", "severity")}
+        if r.get("status") == "skipped":
+            msg = r.get("message") or ""
+            if msg not in keys:
+                keys[msg] = f"s{len(keys)}"
+                reasons[keys[msg]] = msg
+            return {"name": r["name"], "status": "skipped", "reason": keys[msg]}
+        return r
+
+    out = dict(report)
+    out["cases"] = [
+        (
+            {**c, "emlint_results": [record(r) for r in c["emlint_results"]]}
+            if "emlint_results" in c
+            else c
+        )
+        for c in report["cases"]
+    ]
+    out["skip_reasons"] = reasons
+    return out
+
+
+def write_report(path: Path, report: dict[str, Any]) -> None:
+    """The header indented, then one case per line."""
+    head = {k: v for k, v in report.items() if k != "cases"}
+    text = json.dumps(head, indent=1)[:-2]
+    lines = ",\n".join(
+        json.dumps(c, separators=(",", ":"), ensure_ascii=False)
+        for c in report["cases"]
+    )
+    path.write_text(f'{text},\n "cases": [\n{lines}\n ]\n}}\n', encoding="utf-8")
+
+
+def compact_existing() -> int:
+    """Rewrite RESULT_JSON in the compact layout, recording the sha256 it came from."""
+    raw = RESULT_JSON.read_bytes()
+    report = json.loads(raw)
+    if "skip_reasons" in report:
+        print("already compact")
+        return 0
+    report["compacted_from"] = sha256(raw)
+    write_report(RESULT_JSON, compact_report(report))
+    print(f"compacted {len(raw)} -> {RESULT_JSON.stat().st_size} bytes")
+    return 0
+
+
+def verify() -> int:
+    """Rebuild every DEM in corpus_meta.json (and the differential Stim
+    circuits) into OUT_DIR, and check each DEM against its recorded sha256.
+    The DEMs are not committed; this is how a reader gets them back."""
+    meta = json.loads((OUT_DIR / "corpus_meta.json").read_text(encoding="utf-8"))
+    warnings.simplefilter("ignore")
+    built: dict[str, str] = {}
+
+    def keep(entry_id: str, text: str) -> None:
+        if entry_id in meta:
+            (BENCH_ROOT / meta[entry_id]["file"]).write_text(text, encoding="utf-8")
+            built[entry_id] = sha256(text.encode())
+
+    for tier, codes, noises, skip, wrap in (
+        ("native", CODES_A2, NOISE_A2, A2_SKIP, lambda m: m.memory(rounds=3)),
+        ("noise", CODES_A3, NOISE_A3, set(), lambda m: m),
+    ):
+        for code_id, (build, _) in codes.items():
+            memory = wrap(build())
+            for noise_id, (noise, _) in noises.items():
+                if (code_id, noise_id) in skip:
+                    continue
+                for basis in ("X", "Z"):
+                    entry_id = f"{tier}_{code_id}_{basis.lower()}_{noise_id}"
+                    if entry_id in meta:
+                        keep(entry_id, memory[basis].noise(noise()).dem().text())
+    for task, d in DIFFERENTIAL:
+        circuit = stim.Circuit.generated(
+            task,
+            distance=d,
+            rounds=d,
+            after_clifford_depolarization=P,
+            before_round_data_depolarization=P,
+            before_measure_flip_probability=P,
+            after_reset_flip_probability=P,
+        )
+        family = task.split(":")[0] + "_" + task.split(":")[1]
+        entry_id = f"differential_{family}_d{d}_r{d}"
+        (OUT_DIR / f"{entry_id}.stim").write_text(str(circuit), encoding="utf-8")
+        keep(entry_id, to_qliff(rewrite_for_qliff(circuit)).dem().text())
+    missing = sorted(set(meta) - set(built))
+    wrong = sorted(k for k in built if built[k] != meta[k]["dem_sha256"])
+    print(
+        f"{len(built)} of {len(meta)} DEMs rebuilt; {len(wrong)} hash mismatches; {len(missing)} missing"
+    )
+    for k in wrong + missing:
+        print("  ", k)
+    return 0 if not wrong and not missing else 1
+
+
 if __name__ == "__main__":
+    if "--verify" in sys.argv[1:]:
+        sys.exit(verify())
+    if "--compact-existing" in sys.argv[1:]:
+        sys.exit(compact_existing())
     sys.exit(main())
