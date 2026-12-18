@@ -18,9 +18,13 @@
 >   editable install), qliff 1.0.0, stim 1.16.0, Python 3.12.13, macOS 26.6
 >   arm64.
 > - **Evidence:**
->   - `workloads/qliff/`: 28 DEMs, 4 Stim circuits and `corpus_meta.json`
->     (sha256 per DEM). Re-running the producer reproduces the hashes; this
->     was spot-checked on two entries.
+>   - `workloads/qliff/corpus_meta.json`: the sha256 of each of the 28 DEMs.
+>     The DEMs and the 4 Stim circuits (3.3 MB) were committed with this
+>     record and **removed from git on 2026-12-18**: they are regenerable and
+>     now git-ignored, as the widening campaign's are.
+>     `python -I campaigns/run_qliff_ingest_20261218.py --verify` rebuilds
+>     them and checks every hash; all 28 rebuilt byte-identical from an
+>     empty directory.
 >   - `results/QLIFF_INGEST_20261218.json`: every check result.
 >   - `results/RUN_LOG.jsonl`: 28 rows appended (`qliff-ingest-20261218-*`).
 > - **Relationship:** new campaign; supersedes nothing.

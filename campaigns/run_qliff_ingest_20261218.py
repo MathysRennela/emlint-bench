@@ -38,11 +38,14 @@ DEM. `emlint.relate` then runs twice.
 
 Outputs:
 - `workloads/qliff/`: the DEMs, the Stim circuits of tier B, and
-  `corpus_meta.json`;
+  `corpus_meta.json`. Only `corpus_meta.json` is committed; the DEMs and
+  circuits are regenerable and git-ignored (`--verify` rebuilds them);
 - `results/QLIFF_INGEST_20261218.json`;
 - one line per entry appended to `results/RUN_LOG.jsonl`.
 
-Usage: python -I campaigns/run_qliff_ingest_20261218.py   (needs qliff==1.0.0)
+Usage: python -I campaigns/run_qliff_ingest_20261218.py [--verify]   (needs qliff==1.0.0)
+--verify rebuilds the DEMs and circuits, which are not committed, and checks
+each DEM against the sha256 recorded in corpus_meta.json.
 """
 
 from __future__ import annotations
@@ -471,5 +474,50 @@ def main() -> int:
     return 1 if bad else 0
 
 
+def verify() -> int:
+    """Rebuild every DEM in corpus_meta.json (and the differential Stim
+    circuits) into OUT_DIR, and check each DEM against its recorded sha256.
+    The DEMs are not committed; this is how a reader gets them back."""
+    meta = json.loads((OUT_DIR / "corpus_meta.json").read_text(encoding="utf-8"))
+    warnings.simplefilter("ignore")
+    built: dict[str, str] = {}
+
+    def keep(entry_id: str, text: str) -> None:
+        if entry_id in meta:
+            (BENCH_ROOT / meta[entry_id]["file"]).write_text(text, encoding="utf-8")
+            built[entry_id] = sha256(text.encode())
+
+    for code_id, (build, _) in CODES.items():
+        memory = build()
+        for basis in ("X", "Z"):
+            for noise_id, noise in NOISE.items():
+                entry_id = f"native_{code_id}_{basis.lower()}_{noise_id}"
+                if entry_id in meta:
+                    keep(entry_id, memory[basis].noise(noise()).dem().text())
+    for task, d in DIFFERENTIAL:
+        circuit = stim.Circuit.generated(
+            task,
+            distance=d,
+            rounds=d,
+            after_clifford_depolarization=P,
+            before_round_data_depolarization=P,
+            before_measure_flip_probability=P,
+            after_reset_flip_probability=P,
+        )
+        entry_id = f"differential_{task.split(':')[1]}_d{d}_r{d}"
+        (OUT_DIR / f"{entry_id}.stim").write_text(str(circuit), encoding="utf-8")
+        keep(entry_id, to_qliff(circuit).dem().text())
+    missing = sorted(set(meta) - set(built))
+    wrong = sorted(k for k in built if built[k] != meta[k]["dem_sha256"])
+    print(
+        f"{len(built)} of {len(meta)} DEMs rebuilt; {len(wrong)} hash mismatches; {len(missing)} missing"
+    )
+    for k in wrong + missing:
+        print("  ", k)
+    return 0 if not wrong and not missing else 1
+
+
 if __name__ == "__main__":
+    if "--verify" in sys.argv[1:]:
+        sys.exit(verify())
     sys.exit(main())
