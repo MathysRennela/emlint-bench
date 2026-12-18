@@ -14,7 +14,7 @@
 > - **Producer:** `python -I campaigns/run_qliff_ingest_20261218.py` (wall time
 >   about 1 s).
 > - **Environment:** emlint dev tree at
->   `0ed82f8bea309b7390c33bc6e82ae82e01399f20` (pyproject version 0.2.8,
+>   `905001568501f3ee3cfdf4860177b8fd68b63bf9` (pyproject version 0.2.8,
 >   editable install), qliff 1.0.0, stim 1.16.0, Python 3.12.13, macOS 26.6
 >   arm64.
 > - **Evidence:**
@@ -99,11 +99,11 @@ can also be run from the command line.
 The noise model does not change any verdict. Within each code and basis, the
 three DEMs have the same mechanism count and differ only in their rates.
 
-## Adjudication (first pass)
+## Adjudication
 
 | Entry | Finding | Analysis | Status |
 |---|---|---|---|
-| `native_repetition_d5_r5_x_{pauli,readout_asym,damping}` | DEM001 detectability: an observable flip with no detector | In an X-basis repetition memory, every single Z fault on the data flips the X logical while no detector sees it: the code has distance 1 against phase flips. emlint reports a true structural property of the experiment, not a qliff defect. Stim generates only the Z-basis repetition memory, so the corpus has no earlier case of this class. | **pending_adjudication**: a human should choose between "genuine positive" and "expected by construction" |
+| `native_repetition_d5_r5_x_{pauli,readout_asym,damping}` | DEM001 detectability: an observable flip with no detector | In an X-basis repetition memory, every single Z fault on the data flips the X logical while no detector sees it: the code has distance 1 against phase flips. emlint reports a true structural property of the experiment, not a qliff defect. Stim generates only the Z-basis repetition memory, so the corpus has no earlier case of this class. | **EXPECTED STRUCTURE** (maintainer, 2026-12-18): ledger E-025 in emlint-dev. `corpus_meta.json` records `expected_result: known_findings`, `adjudication: expected_structure` |
 
 ## Known limits
 

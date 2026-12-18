@@ -349,17 +349,24 @@ def differential_entries() -> list[dict[str, Any]]:
 # ---------------------------------------------------------------- main
 
 
-# Analysis notes for entries that need human adjudication, keyed by id prefix.
-NOTES = {
-    "native_repetition_d5_r5_x_": (
-        "detectability (DEM001, error) fails on `error(p) L0`: in an X-basis "
-        "repetition memory, every single Z fault on the data flips the X logical "
-        "and no detector, since the code has distance 1 against phase flips. "
-        "This is a true structural property of the experiment, not a qliff "
-        "defect. Stim generates only the Z-basis repetition memory, so the "
-        "corpus has no earlier case. The label (genuine positive, or expected "
-        "by construction) is left to a human."
-    ),
+# Human adjudications, keyed by id prefix. A label applies only while the
+# observed failing verdicts are exactly the adjudicated ones. Otherwise the
+# entry falls back to pending_adjudication, so drift is never labelled
+# silently.
+ADJUDICATIONS = {
+    "native_repetition_d5_r5_x_": {
+        "verdicts": ["detectability:verdict"],
+        "adjudication": "expected_structure",
+        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-025",
+        "note": (
+            "detectability (DEM001, error) fails on `error(p) L0`: in an X-basis "
+            "repetition memory, every single Z fault on the data flips the X "
+            "logical and no detector, since the code has distance 1 against "
+            "phase flips. This is a true structural property of the experiment, "
+            "not a qliff defect. Adjudicated EXPECTED STRUCTURE by the "
+            "maintainer, 2026-12-18."
+        ),
+    },
 }
 
 
@@ -389,9 +396,15 @@ def corpus_meta(rows: list[dict[str, Any]]) -> dict[str, Any]:
             "adjudication": "clean" if clean else None,
             "dem_sha256": r["dem_sha256"],
         }
-        note = next((v for k, v in NOTES.items() if r["id"].startswith(k)), None)
-        if note:
-            meta[r["id"]]["note"] = note
+        adj = next((v for k, v in ADJUDICATIONS.items() if r["id"].startswith(k)), None)
+        verdicts = sorted(s for s in r["emlint_not_passed"] if s.endswith(":verdict"))
+        if adj and not clean and verdicts == adj["verdicts"]:
+            meta[r["id"]].update(
+                expected_result="known_findings",
+                adjudication=adj["adjudication"],
+                ledger=adj["ledger"],
+                note=adj["note"],
+            )
     return meta
 
 

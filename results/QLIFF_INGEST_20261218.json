@@ -10,7 +10,7 @@
   "code_executed": true
  },
  "environment": {
-  "emlint": "dev tree 0ed82f8bea309b7390c33bc6e82ae82e01399f20",
+  "emlint": "dev tree 905001568501f3ee3cfdf4860177b8fd68b63bf9",
   "emlint_pyproject_version": "0.2.8",
   "emlint_module": "/Users/mathysrennela/GitHub/emlint-dev/.claude/worktrees/affectionate-pascal-1d4bd7/emlint/__init__.py",
   "qliff": "1.0.0",
@@ -20,7 +20,7 @@
  },
  "p": 0.001,
  "shots_per_gate": 500,
- "wall_seconds": 0.8674378748983145,
+ "wall_seconds": 0.8576524998061359,
  "cases": [
   {
    "id": "native_surface_d3_r3_x_pauli",
@@ -41,7 +41,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.0025769579224288464,
+   "emlint_seconds": 0.0021296669729053974,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -153,7 +153,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.0014866669662296772,
+   "emlint_seconds": 0.0014674579724669456,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -265,7 +265,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.0014041252434253693,
+   "emlint_seconds": 0.0013856668956577778,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -377,7 +377,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.0013698330149054527,
+   "emlint_seconds": 0.0013651661574840546,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -489,7 +489,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.0013515828177332878,
+   "emlint_seconds": 0.0014241253957152367,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -601,7 +601,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.0013695000670850277,
+   "emlint_seconds": 0.0014030840247869492,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -713,7 +713,7 @@
    "detectors": 120,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.010186875239014626,
+   "emlint_seconds": 0.010210500098764896,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -825,7 +825,7 @@
    "detectors": 120,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.010495834052562714,
+   "emlint_seconds": 0.010393959004431963,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -937,7 +937,7 @@
    "detectors": 120,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.013237415812909603,
+   "emlint_seconds": 0.013257584068924189,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -1049,7 +1049,7 @@
    "detectors": 120,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.010240708943456411,
+   "emlint_seconds": 0.010218834038823843,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -1161,7 +1161,7 @@
    "detectors": 120,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.010259292088449001,
+   "emlint_seconds": 0.009984249714761972,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -1273,7 +1273,7 @@
    "detectors": 120,
    "observables": 1,
    "max_degree": 4,
-   "emlint_seconds": 0.01019945926964283,
+   "emlint_seconds": 0.009961499832570553,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -1385,7 +1385,7 @@
    "detectors": 16,
    "observables": 1,
    "max_degree": 2,
-   "emlint_seconds": 0.0005439165979623795,
+   "emlint_seconds": 0.0005576247349381447,
    "emlint_not_passed": [
     "correctability:inconclusive",
     "detectability:verdict",
@@ -1504,7 +1504,7 @@
    "detectors": 16,
    "observables": 1,
    "max_degree": 2,
-   "emlint_seconds": 0.0005930829793214798,
+   "emlint_seconds": 0.0005835001356899738,
    "emlint_not_passed": [
     "correctability:inconclusive",
     "detectability:verdict",
@@ -1623,7 +1623,7 @@
    "detectors": 16,
    "observables": 1,
    "max_degree": 2,
-   "emlint_seconds": 0.0005685840733349323,
+   "emlint_seconds": 0.0006008753553032875,
    "emlint_not_passed": [
     "correctability:inconclusive",
     "detectability:verdict",
@@ -1742,7 +1742,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 2,
-   "emlint_seconds": 0.0005029579624533653,
+   "emlint_seconds": 0.0004664999432861805,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -1854,7 +1854,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 2,
-   "emlint_seconds": 0.0005207089707255363,
+   "emlint_seconds": 0.0005057081580162048,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -1966,7 +1966,7 @@
    "detectors": 24,
    "observables": 1,
    "max_degree": 2,
-   "emlint_seconds": 0.0004679998382925987,
+   "emlint_seconds": 0.00046400027349591255,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -2078,7 +2078,7 @@
    "detectors": 216,
    "observables": 12,
    "max_degree": 12,
-   "emlint_seconds": 0.07488191733136773,
+   "emlint_seconds": 0.07561812503263354,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -2190,7 +2190,7 @@
    "detectors": 216,
    "observables": 12,
    "max_degree": 12,
-   "emlint_seconds": 0.06793137500062585,
+   "emlint_seconds": 0.06667616683989763,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -2302,7 +2302,7 @@
    "detectors": 216,
    "observables": 12,
    "max_degree": 12,
-   "emlint_seconds": 0.07647962495684624,
+   "emlint_seconds": 0.07466704212129116,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -2414,7 +2414,7 @@
    "detectors": 216,
    "observables": 12,
    "max_degree": 12,
-   "emlint_seconds": 0.07248862506821752,
+   "emlint_seconds": 0.07274033408612013,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -2526,7 +2526,7 @@
    "detectors": 216,
    "observables": 12,
    "max_degree": 12,
-   "emlint_seconds": 0.0675130421295762,
+   "emlint_seconds": 0.06554833287373185,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
@@ -2638,7 +2638,7 @@
    "detectors": 216,
    "observables": 12,
    "max_degree": 12,
-   "emlint_seconds": 0.07332754181697965,
+   "emlint_seconds": 0.0731562920846045,
    "emlint_not_passed": [
     "detector_redundancy:skipped",
     "mechanism_time_span:skipped"
