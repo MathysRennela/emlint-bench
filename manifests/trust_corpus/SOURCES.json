@@ -1,0 +1,154 @@
+{
+  "builder": "campaigns/build_trust_corpus.py",
+  "schema": 1,
+  "sources": {
+    "chromobius": {
+      "description": "chromobius decoder test data",
+      "files": {
+        "circuit": 18,
+        "dem": 18
+      },
+      "license": "Apache-2.0",
+      "parameters": {
+        "glob": "test_data/**/*.stim"
+      },
+      "pin": {
+        "commit": "efae0325e4a8fc13be981434d38e499aa06b989f",
+        "tag": "v1.1.1"
+      },
+      "url": "https://github.com/quantumlib/chromobius"
+    },
+    "cudaq_qec": {
+      "description": "cudaq-qec bivariate-bicycle memory benchmarks",
+      "files": {
+        "circuit": 0,
+        "dem": 0
+      },
+      "license": "Apache-2.0",
+      "parameters": {
+        "glob": "assets/benchmarks/bb{72,144,288}_memory_Z.stim"
+      },
+      "pin": {
+        "commit": "83e53fdf06335728a86a39638a7bc6d646c8bacc",
+        "lfs_sha256": {
+          "assets/benchmarks/bb144_memory_Z.stim": "f566311964759e944f539fa1f536c348a4c82c6ac0fbe6522133edfd420b9545",
+          "assets/benchmarks/bb288_memory_Z.stim": "4c5b1529953632e9e895e2bb217edd9b6c6a775e0c88d71e1727f36a3979134a",
+          "assets/benchmarks/bb72_memory_Z.stim": "d66b882c453c311ab38b2c3691007735760a460dbc1374932ee6ef0b6ebc6299"
+        },
+        "package": "cudaq-qec 0.9.1",
+        "tag": "0.9.1"
+      },
+      "url": "https://github.com/NVIDIA/cudaqx"
+    },
+    "google_zenodo": {
+      "description": "Google, data for \"Suppressing quantum errors by scaling a surface code logical qubit\"",
+      "files": {
+        "circuit": 0,
+        "dem": 393
+      },
+      "license": "CC-BY-4.0",
+      "parameters": {
+        "members": "every *.dem in the archive"
+      },
+      "pin": {
+        "bytes": 315490804,
+        "doi": "10.5281/zenodo.6804040",
+        "file": "google_qec3v5_experiment_data.zip",
+        "md5": "a7fd8b481c3087090093106382dc217d"
+      },
+      "url": "https://zenodo.org/records/6804040"
+    },
+    "qldpc_challenge": {
+      "description": "qldpc-challenge memory circuits",
+      "files": {
+        "circuit": 2660,
+        "dem": 2660
+      },
+      "license": "Apache-2.0",
+      "parameters": {
+        "glob": "circuits/*/memory_{x,z}.stim"
+      },
+      "pin": {
+        "commit": "84b29761ed1f925b73d7eeea653a2d732f96c719"
+      },
+      "url": "https://github.com/unitaryfoundation/qldpc-challenge"
+    },
+    "stim": {
+      "description": "Stim built-in generators, capped sweep",
+      "files": {
+        "circuit": 146,
+        "dem": 146
+      },
+      "license": "Apache-2.0",
+      "parameters": {
+        "distances": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "distances_note": "color_code:memory_xyz uses the odd distances only",
+        "noise": {
+          "after_clifford_depolarization": 0.001,
+          "after_reset_flip_probability": 0.001,
+          "before_measure_flip_probability": 0.001,
+          "before_round_data_depolarization": 0.001
+        },
+        "rounds": "1, 2, d-1, d, 3d (deduplicated; at least 1, at least 2 for the colour code)",
+        "tasks": [
+          "surface_code:rotated_memory_x",
+          "surface_code:rotated_memory_z",
+          "surface_code:unrotated_memory_x",
+          "surface_code:unrotated_memory_z",
+          "repetition_code:memory",
+          "color_code:memory_xyz"
+        ]
+      },
+      "pin": {
+        "stim": "1.16.0"
+      },
+      "url": "https://github.com/quantumlib/Stim"
+    },
+    "tqec": {
+      "description": "tqec gallery block graphs compiled to circuits",
+      "files": {
+        "circuit": 24,
+        "dem": 24
+      },
+      "license": "Apache-2.0",
+      "parameters": {
+        "excluded": {
+          "cz": "the gallery block graph has open ports; tqec 0.2.0 refuses to compile it without fill_ports, which would make it a different circuit"
+        },
+        "gallery": [
+          "memory",
+          "stability",
+          "cnot",
+          "move_rotation",
+          "steane_encoding",
+          "three_cnots"
+        ],
+        "generate_stim_circuit": {
+          "do_not_use_database": true
+        },
+        "k": [
+          1,
+          2
+        ],
+        "noise": "NoiseModel.uniform_depolarizing(0.001)",
+        "observable_basis": [
+          "Z",
+          "X"
+        ]
+      },
+      "pin": {
+        "stim": "1.16.0",
+        "tqec": "0.2.0"
+      },
+      "url": "https://github.com/tqec/tqec"
+    }
+  },
+  "stim": "1.16.0"
+}

@@ -56,3 +56,9 @@ schedule unrolled into a memory experiment with authored annotations) which
 exercises all six registered checks. The repetition and Bacon–Shor hook-check
 gaps are schedule-inherent (no bare weight-4-or-higher cycles) and stay
 recorded as not exercised, not passes.
+
+The trust-audit corpus (`build_trust_corpus.py`) regenerates or re-fetches the
+clean input set for the false-positive audit from six pinned public sources
+and checks every file against `manifests/trust_corpus/FILES.jsonl`. Unlike
+the campaigns above it is not run-once: `--verify` is meant to be rerun
+before each audit. See `manifests/trust_corpus/README.md`.

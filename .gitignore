@@ -4,3 +4,5 @@ __pycache__/
 workloads/dems/
 results/.tmp/
 workloads/scalerqec/
+.cache/
+workloads/trust_corpus/
