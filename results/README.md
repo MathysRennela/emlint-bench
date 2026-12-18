@@ -23,6 +23,7 @@ simulation records, adjudications, and final reports.
 | `raw/demo_exitcodes_20260912.json` | 2026-09-12 | CLI exit-code verification over the demo corpus (`campaigns/verify_demo_exit_codes.py`) | 0/1/2 contract holds; exit 3 never occurs |
 | `raw/demo_perf_20260912.json` + `DEMO_BENCHMARKS_20260912.md` | 2026-09-12 | Performance refresh (SPRINT Day 5; `campaigns/measure_demo_performance.py`) | d=7 suite 33 ms; per-DEM median 2.7 ms |
 | `SCALERQEC_INGEST_20261207.md` + `.json` | 2026-12-07 | ScaLERQEC bundled-circuit producer audit (`campaigns/run_scaler_ingest_20261207.py`; manifest `manifests/SCALERQEC_MANIFEST.jsonl`) | first-pass adjudicated; producer-audit only, not promotion evidence |
+| `QLIFF_INGEST_20261218.md` + `.json` | 2026-12-18 | qliff 1.0.0 producer ingest (`campaigns/run_qliff_ingest_20261218.py`): the first non-Pauli (untwirled) DEM baselines, plus a Stim same-circuit differential; DEMs and `corpus_meta.json` are in `workloads/qliff/` | adjudicated: 25 clean, and the repetition X-basis DEM001 is EXPECTED STRUCTURE (emlint-dev ledger E-026); producer-audit only, not promotion evidence |
 | `redteam/noise_placement_20261217/` | 2026-12-17 | Red-team lane reports for the noise-placement circuit checks (emlint-dev PR #481; adjudications stay in emlint-dev) | frozen record |
 | `raw/` | per campaign | Per-artifact check (`*.emlint.json`) and simulation (`*.simulation.json`) outputs; see `RUN_LOG.jsonl` for the row-to-file map | frozen record |
 

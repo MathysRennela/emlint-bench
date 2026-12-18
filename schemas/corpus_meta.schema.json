@@ -9,8 +9,11 @@
     "compiler_commit": {"type": "string"},
     "circuit_description": {"type": "string"},
     "known_correct": {"type": "boolean"},
-    "expected_result": {"enum": ["all_pass", "pending_adjudication", "known_warnings"]},
+    "expected_result": {"enum": ["all_pass", "pending_adjudication", "known_warnings", "known_findings"]},
     "bug_class_exercised": {"type": ["string", "null"]},
-    "adjudication": {"enum": ["genuine_positive", "false_positive", "stale_artifact", "clean", null]}
+    "adjudication": {"enum": ["genuine_positive", "false_positive", "stale_artifact", "clean", "expected_structure", null]},
+    "ledger": {"type": "string"},
+    "note": {"type": "string"},
+    "dem_sha256": {"type": "string"}
   }
 }
