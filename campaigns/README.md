@@ -62,3 +62,10 @@ clean input set for the false-positive audit from six pinned public sources
 and checks every file against `manifests/trust_corpus/FILES.jsonl`. Unlike
 the campaigns above it is not run-once: `--verify` is meant to be rerun
 before each audit. See `manifests/trust_corpus/README.md`.
+
+`run_trust_audit.py` runs an emlint build over that corpus: every DEM through
+the default DEM battery, every circuit through `--circuit` (optionally widened
+with `--circuit-checks`), at `--severity info`. It hash-checks each file first
+and writes per-file records and a summary to `--out`, which belongs under
+`results/.tmp/` (git-ignored). The adjudicated outcome of a run goes in a
+dated `results/TRUST_AUDIT_*.md` record.
