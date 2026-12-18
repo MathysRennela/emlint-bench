@@ -523,7 +523,7 @@ FINDING_ADJUDICATIONS: dict[str, dict[str, Any]] = {
     "native_hex_color_d3_r3_": {
         "verdicts": ["correctability:verdict"],
         "adjudication": "expected_structure",
-        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-028",
         "note": (
             "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 "
             "undetectable-logical witness against d=3): the hook pattern of E-012 "
@@ -534,7 +534,7 @@ FINDING_ADJUDICATIONS: dict[str, dict[str, Any]] = {
     "noise_hex_color_d3_r3_": {
         "verdicts": ["correctability:verdict"],
         "adjudication": "expected_structure",
-        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-027",
+        "ledger": "emlint-dev notes/audits/FINDINGS_LEDGER.md E-028",
         "note": (
             "qliff's 6.6.6 color code d=3 has circuit distance <= 2 (a weight-2 "
             "undetectable-logical witness against d=3): the hook pattern of E-012 "
